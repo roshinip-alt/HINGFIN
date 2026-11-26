@@ -1,0 +1,1502 @@
+{
+    "360ONE": {
+        "company_name": "360 ONE WAM Ltd.",
+        "symbol": "360ONE",
+        "isin": "INE466L01038",
+        "board_url": "https://mmb.moneycontrol.com/forum-topics/stocks/iwml-511012.html",
+        "moneycontrol_stock_id": "IIFLW54277",
+        "moneycontrol_stock_name": "360 ONE WAM",
+        "moneycontrol_sector": "Finance",
+        "status": "verified"
+    },
+    "ABB": {
+        "company_name": "ABB India Ltd.",
+        "symbol": "ABB",
+        "isin": "INE117A01022",
+        "board_url": "https://mmb.moneycontrol.com/forum-topics/stocks/abb-india-1543.html",
+        "moneycontrol_stock_id": "ABB",
+        "moneycontrol_stock_name": "ABB India",
+        "moneycontrol_sector": "Capital Goods",
+        "status": "verified"
+    },
+    "APLAPOLLO": {
+        "company_name": "APL Apollo Tubes Ltd.",
+        "symbol": "APLAPOLLO",
+        "isin": "INE702C01027",
+        "board_url": "https://mmb.moneycontrol.com/forum-topics/stocks/apl-apollo-246526.html",
+        "moneycontrol_stock_id": "BT09",
+        "moneycontrol_stock_name": "APL Apollo Tubes",
+        "moneycontrol_sector": "Metals & Mining",
+        "status": "verified"
+    },
+    "AUBANK": {
+        "company_name": "AU Small Finance Bank Ltd.",
+        "symbol": "AUBANK",
+        "isin": "INE949L01017",
+        "board_url": "https://mmb.moneycontrol.com/forum-topics/stocks/au-small-finance-510524.html",
+        "moneycontrol_stock_id": "ASF03",
+        "moneycontrol_stock_name": "AU Small Finance Bank",
+        "moneycontrol_sector": "Banks",
+        "status": "verified"
+    },
+    "ADANIENSOL": {
+        "company_name": "Adani Energy Solutions Ltd.",
+        "symbol": "ADANIENSOL",
+        "isin": "INE931S01010",
+        "board_url": "https://mmb.moneycontrol.com/forum-topics/stocks/adani-energy-509969.html",
+        "moneycontrol_stock_id": "AT18",
+        "moneycontrol_stock_name": "Adani Energy Solutions",
+        "moneycontrol_sector": "Power",
+        "status": "verified"
+    },
+    "ADANIGREEN": {
+        "company_name": "Adani Green Energy Ltd.",
+        "symbol": "ADANIGREEN",
+        "isin": "INE364U01010",
+        "board_url": "https://mmb.moneycontrol.com/forum-topics/stocks/adani-green-energy-limited-510793.html",
+        "moneycontrol_stock_id": "ADANI54145",
+        "moneycontrol_stock_name": "Adani Green Energy Limited",
+        "moneycontrol_sector": "Miscellaneous",
+        "status": "verified"
+    },
+    "ADANIPOWER": {
+        "company_name": "Adani Power Ltd.",
+        "symbol": "ADANIPOWER",
+        "isin": "INE814H01029",
+        "board_url": "https://mmb.moneycontrol.com/forum-topics/stocks/adani-power-509081.html",
+        "moneycontrol_stock_id": "AP26",
+        "moneycontrol_stock_name": "Adani Power",
+        "moneycontrol_sector": "Power",
+        "status": "verified"
+    },
+    "ATGL": {
+        "company_name": "Adani Total Gas Ltd.",
+        "symbol": "ATGL",
+        "isin": "INE399L01023",
+        "board_url": "https://mmb.moneycontrol.com/forum-topics/stocks/agl-510879.html",
+        "moneycontrol_stock_id": "ADG01",
+        "moneycontrol_stock_name": "Adani Total Gas",
+        "moneycontrol_sector": "Industrial Gases & Fuels",
+        "status": "verified"
+    },
+    "ABCAPITAL": {
+        "company_name": "Aditya Birla Capital Ltd.",
+        "symbol": "ABCAPITAL",
+        "isin": "INE674K01013",
+        "board_url": "https://mmb.moneycontrol.com/forum-topics/stocks/ab-capital-510634.html",
+        "moneycontrol_stock_id": "ABC07",
+        "moneycontrol_stock_name": "Aditya Birla Capital",
+        "moneycontrol_sector": "Finance",
+        "status": "verified"
+    },
+    "AMBUJACEM": {
+        "company_name": "Ambuja Cements Ltd.",
+        "symbol": "AMBUJACEM",
+        "isin": "INE079A01024",
+        "board_url": "https://mmb.moneycontrol.com/forum-topics/stocks/ambuja-cements-3666.html",
+        "moneycontrol_stock_id": "GAC",
+        "moneycontrol_stock_name": "Ambuja Cements",
+        "moneycontrol_sector": "Construction Materials",
+        "status": "verified"
+    },
+    "APARINDS": {
+        "company_name": "Apar Industries Ltd.",
+        "symbol": "APARINDS",
+        "isin": "INE372A01015",
+        "board_url": "https://mmb.moneycontrol.com/forum-topics/stocks/apar-ind-38701.html",
+        "moneycontrol_stock_id": "AI40",
+        "moneycontrol_stock_name": "Apar Industries",
+        "moneycontrol_sector": "Capital Goods",
+        "status": "verified"
+    },
+    "ASHOKLEY": {
+        "company_name": "Ashok Leyland Ltd.",
+        "symbol": "ASHOKLEY",
+        "isin": "INE208A01029",
+        "board_url": "https://mmb.moneycontrol.com/forum-topics/stocks/ashok-leyland-9001.html",
+        "moneycontrol_stock_id": "AL",
+        "moneycontrol_stock_name": "Ashok Leyland",
+        "moneycontrol_sector": "Automobile & Ancillaries",
+        "status": "verified"
+    },
+    "ASTRAL": {
+        "company_name": "Astral Ltd.",
+        "symbol": "ASTRAL",
+        "isin": "INE006I01046",
+        "board_url": "https://mmb.moneycontrol.com/forum-topics/stocks/astral-poly-tec-246706.html",
+        "moneycontrol_stock_id": "APT02",
+        "moneycontrol_stock_name": "Astral Limited",
+        "moneycontrol_sector": "Plastic Products",
+        "status": "verified"
+    },
+    "AUROPHARMA": {
+        "company_name": "Aurobindo Pharma Ltd.",
+        "symbol": "AUROPHARMA",
+        "isin": "INE406A01037",
+        "board_url": "https://mmb.moneycontrol.com/forum-topics/stocks/aurobindo-pharm-5702.html",
+        "moneycontrol_stock_id": "AP",
+        "moneycontrol_stock_name": "Aurobindo Pharma",
+        "moneycontrol_sector": "Healthcare",
+        "status": "verified"
+    },
+    "DMART": {
+        "company_name": "Avenue Supermarts Ltd.",
+        "symbol": "DMART",
+        "isin": "INE192R01011",
+        "board_url": "https://mmb.moneycontrol.com/forum-topics/stocks/avenue-supermarts-510457.html",
+        "moneycontrol_stock_id": "AS28",
+        "moneycontrol_stock_name": "Avenue Supermarts",
+        "moneycontrol_sector": "Retailing",
+        "status": "verified"
+    },
+    "BSE": {
+        "company_name": "BSE Ltd.",
+        "symbol": "BSE",
+        "isin": "INE118H01025",
+        "board_url": "https://mmb.moneycontrol.com/forum-topics/stocks/bse-510429.html",
+        "moneycontrol_stock_id": "B03",
+        "moneycontrol_stock_name": "BSE Limited",
+        "moneycontrol_sector": "Finance",
+        "status": "verified"
+    },
+    "BAJAJHLDNG": {
+        "company_name": "Bajaj Holdings & Investment Ltd.",
+        "symbol": "BAJAJHLDNG",
+        "isin": "INE118A01012",
+        "board_url": "https://mmb.moneycontrol.com/forum-topics/stocks/bajaj-holdings-2646.html",
+        "moneycontrol_stock_id": "BA",
+        "moneycontrol_stock_name": "Bajaj Holdings & Investment",
+        "moneycontrol_sector": "Finance",
+        "status": "verified"
+    },
+    "BANKBARODA": {
+        "company_name": "Bank of Baroda",
+        "symbol": "BANKBARODA",
+        "isin": "INE028A01039",
+        "board_url": "https://mmb.moneycontrol.com/forum-topics/stocks/bankbaroda-261.html",
+        "moneycontrol_stock_id": "BOB",
+        "moneycontrol_stock_name": "Bank Of Baroda",
+        "moneycontrol_sector": "Banks",
+        "status": "verified"
+    },
+    "BANKINDIA": {
+        "company_name": "Bank of India",
+        "symbol": "BANKINDIA",
+        "isin": "INE084A01016",
+        "board_url": "https://mmb.moneycontrol.com/forum-topics/stocks/bankindia-5501.html",
+        "moneycontrol_stock_id": "BOI",
+        "moneycontrol_stock_name": "Bank Of India",
+        "moneycontrol_sector": "Banks",
+        "status": "verified"
+    },
+    "MAHABANK": {
+        "company_name": "Bank of Maharashtra",
+        "symbol": "MAHABANK",
+        "isin": "INE457A01014",
+        "board_url": "https://mmb.moneycontrol.com/forum-topics/stocks/bankmah-149995.html",
+        "moneycontrol_stock_id": "BM05",
+        "moneycontrol_stock_name": "Bank of Maharashtra",
+        "moneycontrol_sector": "Banks",
+        "status": "verified"
+    },
+    "BDL": {
+        "company_name": "Bharat Dynamics Ltd.",
+        "symbol": "BDL",
+        "isin": "INE171Z01026",
+        "board_url": "https://mmb.moneycontrol.com/forum-topics/stocks/bharat-dynamics-510716.html",
+        "moneycontrol_stock_id": "BDL01",
+        "moneycontrol_stock_name": "Bharat Dynamics",
+        "moneycontrol_sector": "Aviation",
+        "status": "verified"
+    },
+    "BHARATFORG": {
+        "company_name": "Bharat Forge Ltd.",
+        "symbol": "BHARATFORG",
+        "isin": "INE465A01025",
+        "board_url": "https://mmb.moneycontrol.com/forum-topics/stocks/bharat-forge-3184.html",
+        "moneycontrol_stock_id": "BFC",
+        "moneycontrol_stock_name": "Bharat Forge",
+        "moneycontrol_sector": "Metals & Mining",
+        "status": "verified"
+    },
+    "BHEL": {
+        "company_name": "Bharat Heavy Electricals Ltd.",
+        "symbol": "BHEL",
+        "isin": "INE257A01026",
+        "board_url": "https://mmb.moneycontrol.com/forum-topics/stocks/bhel-4062.html",
+        "moneycontrol_stock_id": "BHE",
+        "moneycontrol_stock_name": "Bharat Heavy Electricals",
+        "moneycontrol_sector": "Capital Goods",
+        "status": "verified"
+    },
+    "BPCL": {
+        "company_name": "Bharat Petroleum Corporation Ltd.",
+        "symbol": "BPCL",
+        "isin": "INE029A01011",
+        "board_url": "https://mmb.moneycontrol.com/forum-topics/stocks/bpcl-1145.html",
+        "moneycontrol_stock_id": "BPC",
+        "moneycontrol_stock_name": "Bharat Petroleum Corporation",
+        "moneycontrol_sector": "Oil & Gas",
+        "status": "verified"
+    },
+    "GROWW": {
+        "company_name": "Billionbrains Garage Ventures Ltd.",
+        "symbol": "GROWW",
+        "isin": "INE0HOQ01053",
+        "board_url": "https://mmb.moneycontrol.com/forum-topics/stocks/billionbrains-garage-ventures-ltd-536875.html",
+        "moneycontrol_stock_id": "BGV",
+        "moneycontrol_stock_name": "Billionbrains Garage Ventures",
+        "moneycontrol_sector": "Finance",
+        "status": "verified"
+    },
+    "BIOCON": {
+        "company_name": "Biocon Ltd.",
+        "symbol": "BIOCON",
+        "isin": "INE376G01013",
+        "board_url": "https://mmb.moneycontrol.com/forum-topics/stocks/biocon-144415.html",
+        "moneycontrol_stock_id": "BL03",
+        "moneycontrol_stock_name": "Biocon",
+        "moneycontrol_sector": "Healthcare",
+        "status": "verified"
+    },
+    "BLUESTARCO": {
+        "company_name": "Blue Star Ltd.",
+        "symbol": "BLUESTARCO",
+        "isin": "INE472A01039",
+        "board_url": "https://mmb.moneycontrol.com/forum-topics/stocks/blue-star-23324.html",
+        "moneycontrol_stock_id": "BS",
+        "moneycontrol_stock_name": "Blue Star",
+        "moneycontrol_sector": "Consumer Durables",
+        "status": "verified"
+    },
+    "BOSCHLTD": {
+        "company_name": "Bosch Ltd.",
+        "symbol": "BOSCHLTD",
+        "isin": "INE323A01026",
+        "board_url": "https://mmb.moneycontrol.com/forum-topics/stocks/bosch-16361.html",
+        "moneycontrol_stock_id": "MIC",
+        "moneycontrol_stock_name": "Bosch",
+        "moneycontrol_sector": "Automobile & Ancillaries",
+        "status": "verified"
+    },
+    "BRITANNIA": {
+        "company_name": "Britannia Industries Ltd.",
+        "symbol": "BRITANNIA",
+        "isin": "INE216A01030",
+        "board_url": "https://mmb.moneycontrol.com/forum-topics/stocks/britannia-5083.html",
+        "moneycontrol_stock_id": "BI",
+        "moneycontrol_stock_name": "Britannia Industries",
+        "moneycontrol_sector": "FMCG",
+        "status": "verified"
+    },
+    "CGPOWER": {
+        "company_name": "CG Power and Industrial Solutions Ltd.",
+        "symbol": "CGPOWER",
+        "isin": "INE067A01029",
+        "board_url": "https://mmb.moneycontrol.com/forum-topics/stocks/cg-powerindustrial-solutions-510799.html",
+        "moneycontrol_stock_id": "CG",
+        "moneycontrol_stock_name": "CG Power and Industrial Solutions",
+        "moneycontrol_sector": "Capital Goods",
+        "status": "verified"
+    },
+    "CANBK": {
+        "company_name": "Canara Bank",
+        "symbol": "CANBK",
+        "isin": "INE476A01022",
+        "board_url": "https://mmb.moneycontrol.com/forum-topics/stocks/canara-bank-863.html",
+        "moneycontrol_stock_id": "CB06",
+        "moneycontrol_stock_name": "Canara Bank",
+        "moneycontrol_sector": "Banks",
+        "status": "verified"
+    },
+    "CHOLAFIN": {
+        "company_name": "Cholamandalam Investment and Finance Company Ltd.",
+        "symbol": "CHOLAFIN",
+        "isin": "INE121A01024",
+        "board_url": "https://mmb.moneycontrol.com/forum-topics/stocks/cholamandalam-11302.html",
+        "moneycontrol_stock_id": "CIF01",
+        "moneycontrol_stock_name": "Cholamandalam Investment and Finance Company",
+        "moneycontrol_sector": "Finance",
+        "status": "verified"
+    },
+    "COCHINSHIP": {
+        "company_name": "Cochin Shipyard Ltd.",
+        "symbol": "COCHINSHIP",
+        "isin": "INE704P01025",
+        "board_url": "https://mmb.moneycontrol.com/forum-topics/stocks/cochin-shipyard-510551.html",
+        "moneycontrol_stock_id": "CS17",
+        "moneycontrol_stock_name": "Cochin Shipyard",
+        "moneycontrol_sector": "Ship Building",
+        "status": "verified"
+    },
+    "COFORGE": {
+        "company_name": "Coforge Ltd.",
+        "symbol": "COFORGE",
+        "isin": "INE591G01025",
+        "board_url": "https://mmb.moneycontrol.com/forum-topics/stocks/coforge-185184.html",
+        "moneycontrol_stock_id": "NII02",
+        "moneycontrol_stock_name": "COFORGE",
+        "moneycontrol_sector": "Software & IT Services",
+        "status": "verified"
+    },
+    "COLPAL": {
+        "company_name": "Colgate Palmolive (India) Ltd.",
+        "symbol": "COLPAL",
+        "isin": "INE259A01022",
+        "board_url": "https://mmb.moneycontrol.com/forum-topics/stocks/colgate-921.html",
+        "moneycontrol_stock_id": "CPI",
+        "moneycontrol_stock_name": "Colgate Palmolive (India)",
+        "moneycontrol_sector": "FMCG",
+        "status": "verified"
+    },
+    "CONCOR": {
+        "company_name": "Container Corporation of India Ltd.",
+        "symbol": "CONCOR",
+        "isin": "INE111A01025",
+        "board_url": "https://mmb.moneycontrol.com/forum-topics/stocks/container-corp-5882.html",
+        "moneycontrol_stock_id": "CCI",
+        "moneycontrol_stock_name": "Container Corporation of India",
+        "moneycontrol_sector": "Logistics",
+        "status": "verified"
+    },
+    "CUMMINSIND": {
+        "company_name": "Cummins India Ltd.",
+        "symbol": "CUMMINSIND",
+        "isin": "INE298A01020",
+        "board_url": "https://mmb.moneycontrol.com/forum-topics/stocks/cummins-7061.html",
+        "moneycontrol_stock_id": "CI02",
+        "moneycontrol_stock_name": "Cummins India",
+        "moneycontrol_sector": "Automobile & Ancillaries",
+        "status": "verified"
+    },
+    "DLF": {
+        "company_name": "DLF Ltd.",
+        "symbol": "DLF",
+        "isin": "INE271C01023",
+        "board_url": "https://mmb.moneycontrol.com/forum-topics/stocks/dlf-246763.html",
+        "moneycontrol_stock_id": "D04",
+        "moneycontrol_stock_name": "DLF",
+        "moneycontrol_sector": "Real Estate",
+        "status": "verified"
+    },
+    "DABUR": {
+        "company_name": "Dabur India Ltd.",
+        "symbol": "DABUR",
+        "isin": "INE016A01026",
+        "board_url": "https://mmb.moneycontrol.com/forum-topics/stocks/dabur-india-2551.html",
+        "moneycontrol_stock_id": "DI",
+        "moneycontrol_stock_name": "Dabur India",
+        "moneycontrol_sector": "FMCG",
+        "status": "verified"
+    },
+    "DIVISLAB": {
+        "company_name": "Divi's Laboratories Ltd.",
+        "symbol": "DIVISLAB",
+        "isin": "INE361B01024",
+        "board_url": "https://mmb.moneycontrol.com/forum-topics/stocks/divis-labs-26061.html",
+        "moneycontrol_stock_id": "DL03",
+        "moneycontrol_stock_name": "Divis Laboratories",
+        "moneycontrol_sector": "Healthcare",
+        "status": "verified"
+    },
+    "DIXON": {
+        "company_name": "Dixon Technologies (India) Ltd.",
+        "symbol": "DIXON",
+        "isin": "INE935N01020",
+        "board_url": "https://mmb.moneycontrol.com/forum-topics/stocks/dixon-technologies-510571.html",
+        "moneycontrol_stock_id": "DT07",
+        "moneycontrol_stock_name": "Dixon Technologies",
+        "moneycontrol_sector": "Consumer Durables",
+        "status": "verified"
+    },
+    "EXIDEIND": {
+        "company_name": "Exide Industries Ltd.",
+        "symbol": "EXIDEIND",
+        "isin": "INE302A01020",
+        "board_url": "https://mmb.moneycontrol.com/forum-topics/stocks/exide-ind-10023.html",
+        "moneycontrol_stock_id": "EI",
+        "moneycontrol_stock_name": "Exide Industries",
+        "moneycontrol_sector": "Automobile & Ancillaries",
+        "status": "verified"
+    },
+    "NYKAA": {
+        "company_name": "FSN E-Commerce Ventures Ltd.",
+        "symbol": "NYKAA",
+        "isin": "INE388Y01029",
+        "board_url": "https://mmb.moneycontrol.com/forum-topics/stocks/fsn-e-commerce-511776.html",
+        "moneycontrol_stock_id": "FEV",
+        "moneycontrol_stock_name": "FSN E-Commerce Ventures Nykaa",
+        "moneycontrol_sector": "Software & IT Services",
+        "status": "verified"
+    },
+    "FEDERALBNK": {
+        "company_name": "Federal Bank Ltd.",
+        "symbol": "FEDERALBNK",
+        "isin": "INE171A01029",
+        "board_url": "https://mmb.moneycontrol.com/forum-topics/stocks/federal-bank-6423.html",
+        "moneycontrol_stock_id": "FB",
+        "moneycontrol_stock_name": "Federal Bank",
+        "moneycontrol_sector": "Banks",
+        "status": "verified"
+    },
+    "FORTIS": {
+        "company_name": "Fortis Healthcare Ltd.",
+        "symbol": "FORTIS",
+        "isin": "INE061F01013",
+        "board_url": "https://mmb.moneycontrol.com/forum-topics/stocks/fortis-health-246745.html",
+        "moneycontrol_stock_id": "FH",
+        "moneycontrol_stock_name": "Fortis Healthcare",
+        "moneycontrol_sector": "Healthcare",
+        "status": "verified"
+    },
+    "GAIL": {
+        "company_name": "GAIL (India) Ltd.",
+        "symbol": "GAIL",
+        "isin": "INE129A01019",
+        "board_url": "https://mmb.moneycontrol.com/forum-topics/stocks/gail-1084.html",
+        "moneycontrol_stock_id": "GAI",
+        "moneycontrol_stock_name": "GAIL India",
+        "moneycontrol_sector": "Industrial Gases & Fuels",
+        "status": "verified"
+    },
+    "GVT&D": {
+        "company_name": "GE Vernova T&D India Ltd.",
+        "symbol": "GVT&D",
+        "isin": "INE200A01026",
+        "board_url": "https://mmb.moneycontrol.com/forum-topics/stocks/ge-vernova-td-246244.html",
+        "moneycontrol_stock_id": "GEC",
+        "moneycontrol_stock_name": "GE Vernova TD India",
+        "moneycontrol_sector": "Capital Goods",
+        "status": "verified"
+    },
+    "GMRAIRPORT": {
+        "company_name": "GMR Airports Ltd.",
+        "symbol": "GMRAIRPORT",
+        "isin": "INE776C01039",
+        "board_url": "https://mmb.moneycontrol.com/forum-topics/stocks/gmr-airports-246617.html",
+        "moneycontrol_stock_id": "GI27",
+        "moneycontrol_stock_name": "GMR Airports",
+        "moneycontrol_sector": "Infrastructure",
+        "status": "verified"
+    },
+    "GLENMARK": {
+        "company_name": "Glenmark Pharmaceuticals Ltd.",
+        "symbol": "GLENMARK",
+        "isin": "INE935A01035",
+        "board_url": "https://mmb.moneycontrol.com/forum-topics/stocks/glenmark-54281.html",
+        "moneycontrol_stock_id": "GP08",
+        "moneycontrol_stock_name": "Glenmark Pharma",
+        "moneycontrol_sector": "Healthcare",
+        "status": "verified"
+    },
+    "GODFRYPHLP": {
+        "company_name": "Godfrey Phillips India Ltd.",
+        "symbol": "GODFRYPHLP",
+        "isin": "INE260B01028",
+        "board_url": "https://mmb.moneycontrol.com/forum-topics/stocks/godfrey-phillip-3238.html",
+        "moneycontrol_stock_id": "GPI",
+        "moneycontrol_stock_name": "Godfrey Phillips India",
+        "moneycontrol_sector": "FMCG",
+        "status": "verified"
+    },
+    "GODREJCP": {
+        "company_name": "Godrej Consumer Products Ltd.",
+        "symbol": "GODREJCP",
+        "isin": "INE102D01028",
+        "board_url": "https://mmb.moneycontrol.com/forum-topics/stocks/godrej-consumer-2005.html",
+        "moneycontrol_stock_id": "GCP",
+        "moneycontrol_stock_name": "Godrej Consumer Products",
+        "moneycontrol_sector": "FMCG",
+        "status": "verified"
+    },
+    "GODREJPROP": {
+        "company_name": "Godrej Properties Ltd.",
+        "symbol": "GODREJPROP",
+        "isin": "INE484J01027",
+        "board_url": "https://mmb.moneycontrol.com/forum-topics/stocks/godrej-prop-509103.html",
+        "moneycontrol_stock_id": "GP11",
+        "moneycontrol_stock_name": "Godrej Properties",
+        "moneycontrol_sector": "Real Estate",
+        "status": "verified"
+    },
+    "HDFCAMC": {
+        "company_name": "HDFC Asset Management Company Ltd.",
+        "symbol": "HDFCAMC",
+        "isin": "INE127D01025",
+        "board_url": "https://mmb.moneycontrol.com/forum-topics/stocks/hdfc-asset-management-company-510810.html",
+        "moneycontrol_stock_id": "HAM02",
+        "moneycontrol_stock_name": "HDFC Asset Management Company",
+        "moneycontrol_sector": "Finance",
+        "status": "verified"
+    },
+    "HAVELLS": {
+        "company_name": "Havells India Ltd.",
+        "symbol": "HAVELLS",
+        "isin": "INE176B01034",
+        "board_url": "https://mmb.moneycontrol.com/forum-topics/stocks/havells-india-24362.html",
+        "moneycontrol_stock_id": "HI01",
+        "moneycontrol_stock_name": "Havells India",
+        "moneycontrol_sector": "Capital Goods",
+        "status": "verified"
+    },
+    "HEROMOTOCO": {
+        "company_name": "Hero MotoCorp Ltd.",
+        "symbol": "HEROMOTOCO",
+        "isin": "INE158A01026",
+        "board_url": "https://mmb.moneycontrol.com/forum-topics/stocks/hero-motocorp-1104.html",
+        "moneycontrol_stock_id": "HHM",
+        "moneycontrol_stock_name": "Hero Motocorp",
+        "moneycontrol_sector": "Automobile & Ancillaries",
+        "status": "verified"
+    },
+    "HAL": {
+        "company_name": "Hindustan Aeronautics Ltd.",
+        "symbol": "HAL",
+        "isin": "INE066F01020",
+        "board_url": "https://mmb.moneycontrol.com/forum-topics/stocks/hindustan-aeronautics-510720.html",
+        "moneycontrol_stock_id": "HAL",
+        "moneycontrol_stock_name": "Hindustan Aeronautics",
+        "moneycontrol_sector": "Aviation",
+        "status": "verified"
+    },
+    "HINDCOPPER": {
+        "company_name": "Hindustan Copper Ltd.",
+        "symbol": "HINDCOPPER",
+        "isin": "INE531E01026",
+        "board_url": "https://mmb.moneycontrol.com/forum-topics/stocks/hind-copper-16701.html",
+        "moneycontrol_stock_id": "HC07",
+        "moneycontrol_stock_name": "Hindustan Copper",
+        "moneycontrol_sector": "Metals & Mining",
+        "status": "verified"
+    },
+    "HINDPETRO": {
+        "company_name": "Hindustan Petroleum Corporation Ltd.",
+        "symbol": "HINDPETRO",
+        "isin": "INE094A01015",
+        "board_url": "https://mmb.moneycontrol.com/forum-topics/stocks/hpcl-1981.html",
+        "moneycontrol_stock_id": "HPC",
+        "moneycontrol_stock_name": "Hindustan Petroleum Corporation",
+        "moneycontrol_sector": "Oil & Gas",
+        "status": "verified"
+    },
+    "HINDZINC": {
+        "company_name": "Hindustan Zinc Ltd.",
+        "symbol": "HINDZINC",
+        "isin": "INE267A01025",
+        "board_url": "https://mmb.moneycontrol.com/forum-topics/stocks/hind-zinc-5963.html",
+        "moneycontrol_stock_id": "HZ",
+        "moneycontrol_stock_name": "Hindustan Zinc",
+        "moneycontrol_sector": "Metals & Mining",
+        "status": "verified"
+    },
+    "POWERINDIA": {
+        "company_name": "Hitachi Energy India Ltd.",
+        "symbol": "POWERINDIA",
+        "isin": "INE07Y701011",
+        "board_url": "https://mmb.moneycontrol.com/forum-topics/stocks/abb-power-products-511503.html",
+        "moneycontrol_stock_id": "APP03",
+        "moneycontrol_stock_name": "Hitachi Energy India",
+        "moneycontrol_sector": "Capital Goods",
+        "status": "verified"
+    },
+    "HYUNDAI": {
+        "company_name": "Hyundai Motor India Ltd.",
+        "symbol": "HYUNDAI",
+        "isin": "INE0V6F01027",
+        "board_url": "https://mmb.moneycontrol.com/forum-topics/stocks/hyundai-motor-531811.html",
+        "moneycontrol_stock_id": "HMI01",
+        "moneycontrol_stock_name": "Hyundai Motor India",
+        "moneycontrol_sector": "Automobile & Ancillaries",
+        "status": "verified"
+    },
+    "ICICIGI": {
+        "company_name": "ICICI Lombard General Insurance Company Ltd.",
+        "symbol": "ICICIGI",
+        "isin": "INE765G01017",
+        "board_url": "https://mmb.moneycontrol.com/forum-topics/stocks/icici-lombard-general-insurance-company-510579.html",
+        "moneycontrol_stock_id": "ILG",
+        "moneycontrol_stock_name": "ICICI Lombard General Insurance Company",
+        "moneycontrol_sector": "Insurance",
+        "status": "verified"
+    },
+    "ICICIAMC": {
+        "company_name": "ICICI Prudential Asset Management Company Ltd.",
+        "symbol": "ICICIAMC",
+        "isin": "INE346A01027",
+        "board_url": "https://mmb.moneycontrol.com/forum-topics/stocks/iciciamc-537000.html",
+        "moneycontrol_stock_id": "IPA02",
+        "moneycontrol_stock_name": "ICICI Prudential Asset Management Company",
+        "moneycontrol_sector": "Finance",
+        "status": "verified"
+    },
+    "IDFCFIRSTB": {
+        "company_name": "IDFC First Bank Ltd.",
+        "symbol": "IDFCFIRSTB",
+        "isin": "INE092T01019",
+        "board_url": "https://mmb.moneycontrol.com/forum-topics/stocks/idfc-bank-510116.html",
+        "moneycontrol_stock_id": "IDF01",
+        "moneycontrol_stock_name": "IDFC First Bank",
+        "moneycontrol_sector": "Banks",
+        "status": "verified"
+    },
+    "INDIANB": {
+        "company_name": "Indian Bank",
+        "symbol": "INDIANB",
+        "isin": "INE562A01011",
+        "board_url": "https://mmb.moneycontrol.com/forum-topics/stocks/indian-bank-246711.html",
+        "moneycontrol_stock_id": "IB04",
+        "moneycontrol_stock_name": "Indian Bank",
+        "moneycontrol_sector": "Banks",
+        "status": "verified"
+    },
+    "INDHOTEL": {
+        "company_name": "Indian Hotels Co. Ltd.",
+        "symbol": "INDHOTEL",
+        "isin": "INE053A01029",
+        "board_url": "https://mmb.moneycontrol.com/forum-topics/stocks/indian-hotels-19810.html",
+        "moneycontrol_stock_id": "IHC",
+        "moneycontrol_stock_name": "Indian Hotels Company",
+        "moneycontrol_sector": "Hospitality",
+        "status": "verified"
+    },
+    "IOC": {
+        "company_name": "Indian Oil Corporation Ltd.",
+        "symbol": "IOC",
+        "isin": "INE242A01010",
+        "board_url": "https://mmb.moneycontrol.com/forum-topics/stocks/ioc-4261.html",
+        "moneycontrol_stock_id": "IOC",
+        "moneycontrol_stock_name": "Indian Oil Corporation",
+        "moneycontrol_sector": "Oil & Gas",
+        "status": "verified"
+    },
+    "IRCTC": {
+        "company_name": "Indian Railway Catering And Tourism Corporation Ltd.",
+        "symbol": "IRCTC",
+        "isin": "INE335Y01020",
+        "board_url": "https://mmb.moneycontrol.com/forum-topics/stocks/irctc-511034.html",
+        "moneycontrol_stock_id": "IRC",
+        "moneycontrol_stock_name": "IRCTC - Indian Railway Catering & Tourism Corp",
+        "moneycontrol_sector": "Software & IT Services",
+        "status": "verified"
+    },
+    "IRFC": {
+        "company_name": "Indian Railway Finance Corporation Ltd.",
+        "symbol": "IRFC",
+        "isin": "INE053F01010",
+        "board_url": "https://mmb.moneycontrol.com/forum-topics/stocks/indian-railway-511601.html",
+        "moneycontrol_stock_id": "IRF",
+        "moneycontrol_stock_name": "Indian Railway Finance Corporation",
+        "moneycontrol_sector": "Finance",
+        "status": "verified"
+    },
+    "IREDA": {
+        "company_name": "Indian Renewable Energy Development Agency Ltd.",
+        "symbol": "IREDA",
+        "isin": "INE202E01016",
+        "board_url": "https://mmb.moneycontrol.com/forum-topics/stocks/indian-renewable-515437.html",
+        "moneycontrol_stock_id": "IREDAL",
+        "moneycontrol_stock_name": "Indian Renewable Energy Development Agency",
+        "moneycontrol_sector": "Power",
+        "status": "verified"
+    },
+    "INDUSTOWER": {
+        "company_name": "Indus Towers Ltd.",
+        "symbol": "INDUSTOWER",
+        "isin": "INE121J01017",
+        "board_url": "https://mmb.moneycontrol.com/forum-topics/stocks/bharti-infratel-509525.html",
+        "moneycontrol_stock_id": "BI26",
+        "moneycontrol_stock_name": "INDUS TOWERS",
+        "moneycontrol_sector": "Telecom",
+        "status": "verified"
+    },
+    "INDUSINDBK": {
+        "company_name": "IndusInd Bank Ltd.",
+        "symbol": "INDUSINDBK",
+        "isin": "INE095A01012",
+        "board_url": "https://mmb.moneycontrol.com/forum-topics/stocks/indusind-bank-666.html",
+        "moneycontrol_stock_id": "IIB",
+        "moneycontrol_stock_name": "IndusInd Bank",
+        "moneycontrol_sector": "Banks",
+        "status": "verified"
+    },
+    "NAUKRI": {
+        "company_name": "Info Edge (India) Ltd.",
+        "symbol": "NAUKRI",
+        "isin": "INE663F01032",
+        "board_url": "https://mmb.moneycontrol.com/forum-topics/stocks/info-edge-246658.html",
+        "moneycontrol_stock_id": "IEI01",
+        "moneycontrol_stock_name": "Info Edge India",
+        "moneycontrol_sector": "Miscellaneous",
+        "status": "verified"
+    },
+    "JSWENERGY": {
+        "company_name": "JSW Energy Ltd.",
+        "symbol": "JSWENERGY",
+        "isin": "INE121E01018",
+        "board_url": "https://mmb.moneycontrol.com/forum-topics/stocks/jsw-energy-509101.html",
+        "moneycontrol_stock_id": "JE02",
+        "moneycontrol_stock_name": "JSW Energy",
+        "moneycontrol_sector": "Power",
+        "status": "verified"
+    },
+    "JINDALSTEL": {
+        "company_name": "Jindal Steel Ltd.",
+        "symbol": "JINDALSTEL",
+        "isin": "INE749A01030",
+        "board_url": "https://mmb.moneycontrol.com/forum-topics/stocks/jindal-steel-43561.html",
+        "moneycontrol_stock_id": "JSP",
+        "moneycontrol_stock_name": "Jindal Steel",
+        "moneycontrol_sector": "Metals & Mining",
+        "status": "verified"
+    },
+    "JUBLFOOD": {
+        "company_name": "Jubilant Foodworks Ltd.",
+        "symbol": "JUBLFOOD",
+        "isin": "INE797F01020",
+        "board_url": "https://mmb.moneycontrol.com/forum-topics/stocks/jubilant-food-509107.html",
+        "moneycontrol_stock_id": "JF04",
+        "moneycontrol_stock_name": "Jubilant Foodworks",
+        "moneycontrol_sector": "FMCG",
+        "status": "verified"
+    },
+    "KEI": {
+        "company_name": "KEI Industries Ltd.",
+        "symbol": "KEI",
+        "isin": "INE878B01027",
+        "board_url": "https://mmb.moneycontrol.com/forum-topics/stocks/kei-industries-243673.html",
+        "moneycontrol_stock_id": "KEI",
+        "moneycontrol_stock_name": "KEI Industries",
+        "moneycontrol_sector": "Electricals",
+        "status": "verified"
+    },
+    "KALYANKJIL": {
+        "company_name": "Kalyan Jewellers India Ltd.",
+        "symbol": "KALYANKJIL",
+        "isin": "INE303R01014",
+        "board_url": "https://mmb.moneycontrol.com/forum-topics/stocks/kalyan-jewellers-511634.html",
+        "moneycontrol_stock_id": "KJI01",
+        "moneycontrol_stock_name": "Kalyan Jewellers India",
+        "moneycontrol_sector": "Diamond  &  Jewellery",
+        "status": "verified"
+    },
+    "LTF": {
+        "company_name": "L&T Finance Ltd.",
+        "symbol": "LTF",
+        "isin": "INE498L01015",
+        "board_url": "https://mmb.moneycontrol.com/forum-topics/stocks/lt-finance-509294.html",
+        "moneycontrol_stock_id": "LFH",
+        "moneycontrol_stock_name": "L&T Finance",
+        "moneycontrol_sector": "Finance",
+        "status": "verified"
+    },
+    "LGEINDIA": {
+        "company_name": "LG Electronics India Ltd.",
+        "symbol": "LGEINDIA",
+        "isin": "INE324D01010",
+        "board_url": "https://mmb.moneycontrol.com/forum-topics/stocks/lg-electronics-india-ltd-536836.html",
+        "moneycontrol_stock_id": "LEI",
+        "moneycontrol_stock_name": "LG Electronics India",
+        "moneycontrol_sector": "Consumer Durables",
+        "status": "verified"
+    },
+    "LICHSGFIN": {
+        "company_name": "LIC Housing Finance Ltd.",
+        "symbol": "LICHSGFIN",
+        "isin": "INE115A01026",
+        "board_url": "https://mmb.moneycontrol.com/forum-topics/stocks/lic-housing-fin-884.html",
+        "moneycontrol_stock_id": "LIC",
+        "moneycontrol_stock_name": "LIC Housing Finance",
+        "moneycontrol_sector": "Finance",
+        "status": "verified"
+    },
+    "LTM": {
+        "company_name": "LTM Ltd.",
+        "symbol": "LTM",
+        "isin": "INE214T01019",
+        "board_url": "https://mmb.moneycontrol.com/forum-topics/stocks/ltm-510289.html",
+        "moneycontrol_stock_id": "LI09",
+        "moneycontrol_stock_name": "LTM",
+        "moneycontrol_sector": "Software & IT Services",
+        "status": "verified"
+    },
+    "LAURUSLABS": {
+        "company_name": "Laurus Labs Ltd.",
+        "symbol": "LAURUSLABS",
+        "isin": "INE947Q01028",
+        "board_url": "https://mmb.moneycontrol.com/forum-topics/stocks/laurus-labs-510408.html",
+        "moneycontrol_stock_id": "LL06",
+        "moneycontrol_stock_name": "Laurus Labs",
+        "moneycontrol_sector": "Healthcare",
+        "status": "verified"
+    },
+    "LENSKART": {
+        "company_name": "Lenskart Solutions Ltd.",
+        "symbol": "LENSKART",
+        "isin": "INE956O01016",
+        "board_url": "https://mmb.moneycontrol.com/forum-topics/stocks/lenskart-solutions-ltd-536868.html",
+        "moneycontrol_stock_id": "LSL",
+        "moneycontrol_stock_name": "Lenskart Solutions",
+        "moneycontrol_sector": "Retailing",
+        "status": "verified"
+    },
+    "LICI": {
+        "company_name": "Life Insurance Corporation of India",
+        "symbol": "LICI",
+        "isin": "INE0J1Y01017",
+        "board_url": "https://mmb.moneycontrol.com/forum-topics/stocks/life-insurance-511939.html",
+        "moneycontrol_stock_id": "LIC09",
+        "moneycontrol_stock_name": "Life Insurance Corporation of India",
+        "moneycontrol_sector": "Insurance",
+        "status": "verified"
+    },
+    "LODHA": {
+        "company_name": "Lodha Developers Ltd.",
+        "symbol": "LODHA",
+        "isin": "INE670K01029",
+        "board_url": "https://mmb.moneycontrol.com/forum-topics/stocks/lodha-developer-511654.html",
+        "moneycontrol_stock_id": "MD04",
+        "moneycontrol_stock_name": "Lodha Developers",
+        "moneycontrol_sector": "Real Estate",
+        "status": "verified"
+    },
+    "LUPIN": {
+        "company_name": "Lupin Ltd.",
+        "symbol": "LUPIN",
+        "isin": "INE326A01037",
+        "board_url": "https://mmb.moneycontrol.com/forum-topics/stocks/lupin-4061.html",
+        "moneycontrol_stock_id": "LC03",
+        "moneycontrol_stock_name": "Lupin",
+        "moneycontrol_sector": "Healthcare",
+        "status": "verified"
+    },
+    "MRF": {
+        "company_name": "MRF Ltd.",
+        "symbol": "MRF",
+        "isin": "INE883A01011",
+        "board_url": "https://mmb.moneycontrol.com/forum-topics/stocks/mrf-44661.html",
+        "moneycontrol_stock_id": "MRF",
+        "moneycontrol_stock_name": "MRF",
+        "moneycontrol_sector": "Automobile & Ancillaries",
+        "status": "verified"
+    },
+    "M&MFIN": {
+        "company_name": "Mahindra & Mahindra Financial Services Ltd.",
+        "symbol": "M&MFIN",
+        "isin": "INE774D01024",
+        "board_url": "https://mmb.moneycontrol.com/forum-topics/stocks/mm-financial-246334.html",
+        "moneycontrol_stock_id": "MMF04",
+        "moneycontrol_stock_name": "Mahindra and Mahindra Financial Services",
+        "moneycontrol_sector": "Finance",
+        "status": "verified"
+    },
+    "MANKIND": {
+        "company_name": "Mankind Pharma Ltd.",
+        "symbol": "MANKIND",
+        "isin": "INE634S01028",
+        "board_url": "https://mmb.moneycontrol.com/forum-topics/stocks/mankind-pharma-512229.html",
+        "moneycontrol_stock_id": "MP21",
+        "moneycontrol_stock_name": "Mankind Pharma",
+        "moneycontrol_sector": "Healthcare",
+        "status": "verified"
+    },
+    "MARICO": {
+        "company_name": "Marico Ltd.",
+        "symbol": "MARICO",
+        "isin": "INE196A01026",
+        "board_url": "https://mmb.moneycontrol.com/forum-topics/stocks/marico-982.html",
+        "moneycontrol_stock_id": "MI25",
+        "moneycontrol_stock_name": "Marico",
+        "moneycontrol_sector": "FMCG",
+        "status": "verified"
+    },
+    "MFSL": {
+        "company_name": "Max Financial Services Ltd.",
+        "symbol": "MFSL",
+        "isin": "INE180A01020",
+        "board_url": "https://mmb.moneycontrol.com/forum-topics/stocks/max-financial-2584.html",
+        "moneycontrol_stock_id": "MI",
+        "moneycontrol_stock_name": "Max Financial Services",
+        "moneycontrol_sector": "Finance",
+        "status": "verified"
+    },
+    "MAZDOCK": {
+        "company_name": "Mazagoan Dock Shipbuilders Ltd.",
+        "symbol": "MAZDOCK",
+        "isin": "INE249Z01020",
+        "board_url": "https://mmb.moneycontrol.com/forum-topics/stocks/mazagon-511560.html",
+        "moneycontrol_stock_id": "MDS01",
+        "moneycontrol_stock_name": "Mazagon Dock Shipbuilders",
+        "moneycontrol_sector": "Ship Building",
+        "status": "verified"
+    },
+    "MEESHO": {
+        "company_name": "Meesho Ltd.",
+        "symbol": "MEESHO",
+        "isin": "INE0VDM01015",
+        "board_url": "https://mmb.moneycontrol.com/forum-topics/stocks/meesho-ltd-536969.html",
+        "moneycontrol_stock_id": "ML15",
+        "moneycontrol_stock_name": "Meesho",
+        "moneycontrol_sector": "Retailing",
+        "status": "verified"
+    },
+    "MOTILALOFS": {
+        "company_name": "Motilal Oswal Financial Services Ltd.",
+        "symbol": "MOTILALOFS",
+        "isin": "INE338I01027",
+        "board_url": "https://mmb.moneycontrol.com/forum-topics/stocks/motilal-oswal-246796.html",
+        "moneycontrol_stock_id": "MOF01",
+        "moneycontrol_stock_name": "Motilal Oswal Financial Services",
+        "moneycontrol_sector": "Finance",
+        "status": "verified"
+    },
+    "MPHASIS": {
+        "company_name": "MphasiS Ltd.",
+        "symbol": "MPHASIS",
+        "isin": "INE356A01018",
+        "board_url": "https://mmb.moneycontrol.com/forum-topics/stocks/mphasis-963.html",
+        "moneycontrol_stock_id": "BFL",
+        "moneycontrol_stock_name": "MphasiS",
+        "moneycontrol_sector": "Software & IT Services",
+        "status": "verified"
+    },
+    "MCX": {
+        "company_name": "Multi Commodity Exchange of India Ltd.",
+        "symbol": "MCX",
+        "isin": "INE745G01043",
+        "board_url": "https://mmb.moneycontrol.com/forum-topics/stocks/mcx-india-509410.html",
+        "moneycontrol_stock_id": "MCE",
+        "moneycontrol_stock_name": "Multi Commodity Exchange of India",
+        "moneycontrol_sector": "Finance",
+        "status": "verified"
+    },
+    "MUTHOOTFIN": {
+        "company_name": "Muthoot Finance Ltd.",
+        "symbol": "MUTHOOTFIN",
+        "isin": "INE414G01012",
+        "board_url": "https://mmb.moneycontrol.com/forum-topics/stocks/muthoot-finance-509238.html",
+        "moneycontrol_stock_id": "MF19",
+        "moneycontrol_stock_name": "Muthoot Finance",
+        "moneycontrol_sector": "Finance",
+        "status": "verified"
+    },
+    "NHPC": {
+        "company_name": "NHPC Ltd.",
+        "symbol": "NHPC",
+        "isin": "INE848E01016",
+        "board_url": "https://mmb.moneycontrol.com/forum-topics/stocks/nhpc-509082.html",
+        "moneycontrol_stock_id": "N07",
+        "moneycontrol_stock_name": "NHPC",
+        "moneycontrol_sector": "Power",
+        "status": "verified"
+    },
+    "NLCINDIA": {
+        "company_name": "NLC India Ltd.",
+        "symbol": "NLCINDIA",
+        "isin": "INE589A01014",
+        "board_url": "https://mmb.moneycontrol.com/forum-topics/stocks/nlc-india-6563.html",
+        "moneycontrol_stock_id": "NLC",
+        "moneycontrol_stock_name": "NLC India",
+        "moneycontrol_sector": "Power",
+        "status": "verified"
+    },
+    "NMDC": {
+        "company_name": "NMDC Ltd.",
+        "symbol": "NMDC",
+        "isin": "INE584A01023",
+        "board_url": "https://mmb.moneycontrol.com/forum-topics/stocks/nmdc-68630.html",
+        "moneycontrol_stock_id": "NMD01",
+        "moneycontrol_stock_name": "NMDC",
+        "moneycontrol_sector": "Metals & Mining",
+        "status": "verified"
+    },
+    "NATIONALUM": {
+        "company_name": "National Aluminium Co. Ltd.",
+        "symbol": "NATIONALUM",
+        "isin": "INE139A01034",
+        "board_url": "https://mmb.moneycontrol.com/forum-topics/stocks/nalco-3161.html",
+        "moneycontrol_stock_id": "NAC",
+        "moneycontrol_stock_name": "National Aluminium Company",
+        "moneycontrol_sector": "Metals & Mining",
+        "status": "verified"
+    },
+    "OBEROIRLTY": {
+        "company_name": "Oberoi Realty Ltd.",
+        "symbol": "OBEROIRLTY",
+        "isin": "INE093I01010",
+        "board_url": "https://mmb.moneycontrol.com/forum-topics/stocks/oberoi-realty-509192.html",
+        "moneycontrol_stock_id": "OR",
+        "moneycontrol_stock_name": "Oberoi Realty",
+        "moneycontrol_sector": "Real Estate",
+        "status": "verified"
+    },
+    "OIL": {
+        "company_name": "Oil India Ltd.",
+        "symbol": "OIL",
+        "isin": "INE274J01014",
+        "board_url": "https://mmb.moneycontrol.com/forum-topics/stocks/oil-india-509083.html",
+        "moneycontrol_stock_id": "OI13",
+        "moneycontrol_stock_name": "Oil India",
+        "moneycontrol_sector": "Oil & Gas",
+        "status": "verified"
+    },
+    "PAYTM": {
+        "company_name": "One 97 Communications Ltd.",
+        "symbol": "PAYTM",
+        "isin": "INE982J01020",
+        "board_url": "https://mmb.moneycontrol.com/forum-topics/stocks/one97-comm-509222.html",
+        "moneycontrol_stock_id": "OC10",
+        "moneycontrol_stock_name": "One 97 Communications Paytm",
+        "moneycontrol_sector": "Software & IT Services",
+        "status": "verified"
+    },
+    "OFSS": {
+        "company_name": "Oracle Financial Services Software Ltd.",
+        "symbol": "OFSS",
+        "isin": "INE881D01027",
+        "board_url": "https://mmb.moneycontrol.com/forum-topics/stocks/oracle-fin-serv-1461.html",
+        "moneycontrol_stock_id": "S11",
+        "moneycontrol_stock_name": "Oracle Financial Services Software",
+        "moneycontrol_sector": "Software & IT Services",
+        "status": "verified"
+    },
+    "POLICYBZR": {
+        "company_name": "PB Fintech Ltd.",
+        "symbol": "POLICYBZR",
+        "isin": "INE417T01026",
+        "board_url": "https://mmb.moneycontrol.com/forum-topics/stocks/pb-fintech-511781.html",
+        "moneycontrol_stock_id": "PF15",
+        "moneycontrol_stock_name": "PB Fintech",
+        "moneycontrol_sector": "Insurance",
+        "status": "verified"
+    },
+    "PIIND": {
+        "company_name": "PI Industries Ltd.",
+        "symbol": "PIIND",
+        "isin": "INE603J01030",
+        "board_url": "https://mmb.moneycontrol.com/forum-topics/stocks/pi-industries-93070.html",
+        "moneycontrol_stock_id": "PII",
+        "moneycontrol_stock_name": "PI Industries",
+        "moneycontrol_sector": "Chemicals",
+        "status": "verified"
+    },
+    "PAGEIND": {
+        "company_name": "Page Industries Ltd.",
+        "symbol": "PAGEIND",
+        "isin": "INE761H01022",
+        "board_url": "https://mmb.moneycontrol.com/forum-topics/stocks/page-industries-246710.html",
+        "moneycontrol_stock_id": "PI35",
+        "moneycontrol_stock_name": "Page Industries",
+        "moneycontrol_sector": "Textiles",
+        "status": "verified"
+    },
+    "PATANJALI": {
+        "company_name": "Patanjali Foods Ltd.",
+        "symbol": "PATANJALI",
+        "isin": "INE619A01035",
+        "board_url": "https://mmb.moneycontrol.com/forum-topics/stocks/patanjali-foods-114055.html",
+        "moneycontrol_stock_id": "RSI",
+        "moneycontrol_stock_name": "Patanjali Foods",
+        "moneycontrol_sector": "Agri",
+        "status": "verified"
+    },
+    "PERSISTENT": {
+        "company_name": "Persistent Systems Ltd.",
+        "symbol": "PERSISTENT",
+        "isin": "INE262H01021",
+        "board_url": "https://mmb.moneycontrol.com/forum-topics/stocks/persistent-509130.html",
+        "moneycontrol_stock_id": "PS15",
+        "moneycontrol_stock_name": "Persistent Systems",
+        "moneycontrol_sector": "Software & IT Services",
+        "status": "verified"
+    },
+    "PHOENIXLTD": {
+        "company_name": "Phoenix Mills Ltd.",
+        "symbol": "PHOENIXLTD",
+        "isin": "INE211B01039",
+        "board_url": "https://mmb.moneycontrol.com/forum-topics/stocks/phoenix-mills-81730.html",
+        "moneycontrol_stock_id": "PM02",
+        "moneycontrol_stock_name": "Phoenix Mills",
+        "moneycontrol_sector": "Real Estate",
+        "status": "verified"
+    },
+    "PIDILITIND": {
+        "company_name": "Pidilite Industries Ltd.",
+        "symbol": "PIDILITIND",
+        "isin": "INE318A01026",
+        "board_url": "https://mmb.moneycontrol.com/forum-topics/stocks/pidilite-ind-9021.html",
+        "moneycontrol_stock_id": "PI11",
+        "moneycontrol_stock_name": "Pidilite Industries",
+        "moneycontrol_sector": "Chemicals",
+        "status": "verified"
+    },
+    "POLYCAB": {
+        "company_name": "Polycab India Ltd.",
+        "symbol": "POLYCAB",
+        "isin": "INE455K01017",
+        "board_url": "https://mmb.moneycontrol.com/forum-topics/stocks/polycab-510962.html",
+        "moneycontrol_stock_id": "PI41",
+        "moneycontrol_stock_name": "Polycab India",
+        "moneycontrol_sector": "Electricals",
+        "status": "verified"
+    },
+    "PFC": {
+        "company_name": "Power Finance Corporation Ltd.",
+        "symbol": "PFC",
+        "isin": "INE134E01011",
+        "board_url": "https://mmb.moneycontrol.com/forum-topics/stocks/power-finance-246729.html",
+        "moneycontrol_stock_id": "PFC02",
+        "moneycontrol_stock_name": "Power Finance Corporation",
+        "moneycontrol_sector": "Finance",
+        "status": "verified"
+    },
+    "PREMIERENE": {
+        "company_name": "Premier Energies Ltd.",
+        "symbol": "PREMIERENE",
+        "isin": "INE0BS701011",
+        "board_url": "https://mmb.moneycontrol.com/forum-topics/stocks/premier-energies-530223.html",
+        "moneycontrol_stock_id": "PEL07",
+        "moneycontrol_stock_name": "Premier Energies",
+        "moneycontrol_sector": "Capital Goods",
+        "status": "verified"
+    },
+    "PRESTIGE": {
+        "company_name": "Prestige Estates Projects Ltd.",
+        "symbol": "PRESTIGE",
+        "isin": "INE811K01011",
+        "board_url": "https://mmb.moneycontrol.com/forum-topics/stocks/prestige-estate-509212.html",
+        "moneycontrol_stock_id": "PEP02",
+        "moneycontrol_stock_name": "Prestige Estates Projects",
+        "moneycontrol_sector": "Real Estate",
+        "status": "verified"
+    },
+    "PNB": {
+        "company_name": "Punjab National Bank",
+        "symbol": "PNB",
+        "isin": "INE160A01022",
+        "board_url": "https://mmb.moneycontrol.com/forum-topics/stocks/pnb-684.html",
+        "moneycontrol_stock_id": "PNB05",
+        "moneycontrol_stock_name": "Punjab National Bank",
+        "moneycontrol_sector": "Banks",
+        "status": "verified"
+    },
+    "RECLTD": {
+        "company_name": "REC Ltd.",
+        "symbol": "RECLTD",
+        "isin": "INE020B01018",
+        "board_url": "https://mmb.moneycontrol.com/forum-topics/stocks/rec-246856.html",
+        "moneycontrol_stock_id": "REC02",
+        "moneycontrol_stock_name": "REC",
+        "moneycontrol_sector": "Finance",
+        "status": "verified"
+    },
+    "RADICO": {
+        "company_name": "Radico Khaitan Ltd",
+        "symbol": "RADICO",
+        "isin": "INE944F01028",
+        "board_url": "https://mmb.moneycontrol.com/forum-topics/stocks/radico-khaitan-244777.html",
+        "moneycontrol_stock_id": "RK01",
+        "moneycontrol_stock_name": "Radico Khaitan",
+        "moneycontrol_sector": "Alcohol",
+        "status": "verified"
+    },
+    "RVNL": {
+        "company_name": "Rail Vikas Nigam Ltd.",
+        "symbol": "RVNL",
+        "isin": "INE415G01027",
+        "board_url": "https://mmb.moneycontrol.com/forum-topics/stocks/rail-vikas-510959.html",
+        "moneycontrol_stock_id": "RVN",
+        "moneycontrol_stock_name": "Rail Vikas Nigam",
+        "moneycontrol_sector": "Infrastructure",
+        "status": "verified"
+    },
+    "SBICARD": {
+        "company_name": "SBI Cards and Payment Services Ltd.",
+        "symbol": "SBICARD",
+        "isin": "INE018E01016",
+        "board_url": "https://mmb.moneycontrol.com/forum-topics/stocks/sbi-cards-511496.html",
+        "moneycontrol_stock_id": "SCP03",
+        "moneycontrol_stock_name": "SBI Cards & Payment Services",
+        "moneycontrol_sector": "Finance",
+        "status": "verified"
+    },
+    "SRF": {
+        "company_name": "SRF Ltd.",
+        "symbol": "SRF",
+        "isin": "INE647A01010",
+        "board_url": "https://mmb.moneycontrol.com/forum-topics/stocks/srf-20421.html",
+        "moneycontrol_stock_id": "SRF",
+        "moneycontrol_stock_name": "SRF",
+        "moneycontrol_sector": "Diversified",
+        "status": "verified"
+    },
+    "MOTHERSON": {
+        "company_name": "Samvardhana Motherson International Ltd.",
+        "symbol": "MOTHERSON",
+        "isin": "INE775A01035",
+        "board_url": "https://mmb.moneycontrol.com/forum-topics/stocks/motherson-sumi-39345.html",
+        "moneycontrol_stock_id": "MSS01",
+        "moneycontrol_stock_name": "Samvardhana Motherson International",
+        "moneycontrol_sector": "Automobile & Ancillaries",
+        "status": "verified"
+    },
+    "ENRIN": {
+        "company_name": "Siemens Energy India Ltd.",
+        "symbol": "ENRIN",
+        "isin": "INE1NPP01017",
+        "board_url": "https://mmb.moneycontrol.com/forum-topics/stocks/siemens-energy-536763.html",
+        "moneycontrol_stock_id": "SEI11",
+        "moneycontrol_stock_name": "Siemens Energy India",
+        "moneycontrol_sector": "Capital Goods",
+        "status": "verified"
+    },
+    "SIEMENS": {
+        "company_name": "Siemens Ltd.",
+        "symbol": "SIEMENS",
+        "isin": "INE003A01024",
+        "board_url": "https://mmb.moneycontrol.com/forum-topics/stocks/siemens-3322.html",
+        "moneycontrol_stock_id": "S",
+        "moneycontrol_stock_name": "Siemens",
+        "moneycontrol_sector": "Capital Goods",
+        "status": "verified"
+    },
+    "SOLARINDS": {
+        "company_name": "Solar Industries India Ltd.",
+        "symbol": "SOLARINDS",
+        "isin": "INE343H01029",
+        "board_url": "https://mmb.moneycontrol.com/forum-topics/stocks/solar-ind-246355.html",
+        "moneycontrol_stock_id": "SE20",
+        "moneycontrol_stock_name": "Solar Industries India",
+        "moneycontrol_sector": "Chemicals",
+        "status": "verified"
+    },
+    "SAIL": {
+        "company_name": "Steel Authority of India Ltd.",
+        "symbol": "SAIL",
+        "isin": "INE114A01011",
+        "board_url": "https://mmb.moneycontrol.com/forum-topics/stocks/sail-1022.html",
+        "moneycontrol_stock_id": "SAI",
+        "moneycontrol_stock_name": "Steel Authority of India",
+        "moneycontrol_sector": "Metals & Mining",
+        "status": "verified"
+    },
+    "SUPREMEIND": {
+        "company_name": "Supreme Industries Ltd.",
+        "symbol": "SUPREMEIND",
+        "isin": "INE195A01028",
+        "board_url": "https://mmb.moneycontrol.com/forum-topics/stocks/supreme-ind-41084.html",
+        "moneycontrol_stock_id": "SI48",
+        "moneycontrol_stock_name": "Supreme Industries",
+        "moneycontrol_sector": "Plastic Products",
+        "status": "verified"
+    },
+    "SUZLON": {
+        "company_name": "Suzlon Energy Ltd.",
+        "symbol": "SUZLON",
+        "isin": "INE040H01021",
+        "board_url": "https://mmb.moneycontrol.com/forum-topics/stocks/suzlon-energy-246287.html",
+        "moneycontrol_stock_id": "SE17",
+        "moneycontrol_stock_name": "Suzlon Energy",
+        "moneycontrol_sector": "Capital Goods",
+        "status": "verified"
+    },
+    "SWIGGY": {
+        "company_name": "Swiggy Ltd.",
+        "symbol": "SWIGGY",
+        "isin": "INE00H001014",
+        "board_url": "https://mmb.moneycontrol.com/forum-topics/stocks/swiggy-531322.html",
+        "moneycontrol_stock_id": "SL23",
+        "moneycontrol_stock_name": "Swiggy",
+        "moneycontrol_sector": "Software & IT Services",
+        "status": "verified"
+    },
+    "TVSMOTOR": {
+        "company_name": "TVS Motor Company Ltd.",
+        "symbol": "TVSMOTOR",
+        "isin": "INE494B01023",
+        "board_url": "https://mmb.moneycontrol.com/forum-topics/stocks/tvs-motor-65222.html",
+        "moneycontrol_stock_id": "TVS",
+        "moneycontrol_stock_name": "TVS Motor Company",
+        "moneycontrol_sector": "Automobile & Ancillaries",
+        "status": "verified"
+    },
+    "TATACAP": {
+        "company_name": "Tata Capital Ltd.",
+        "symbol": "TATACAP",
+        "isin": "INE976I01016",
+        "board_url": "https://mmb.moneycontrol.com/forum-topics/stocks/tata-capital-536856.html",
+        "moneycontrol_stock_id": "TCL06",
+        "moneycontrol_stock_name": "Tata Capital",
+        "moneycontrol_sector": "Finance",
+        "status": "verified"
+    },
+    "TATACOMM": {
+        "company_name": "Tata Communications Ltd.",
+        "symbol": "TATACOMM",
+        "isin": "INE151A01013",
+        "board_url": "https://mmb.moneycontrol.com/forum-topics/stocks/tata-comm-3561.html",
+        "moneycontrol_stock_id": "VSN",
+        "moneycontrol_stock_name": "Tata Communications",
+        "moneycontrol_sector": "Telecom",
+        "status": "verified"
+    },
+    "TMCV": {
+        "company_name": "Tata Motors Ltd.",
+        "symbol": "TMCV",
+        "isin": "INE1TAE01010",
+        "board_url": "https://mmb.moneycontrol.com/forum-topics/stocks/tata-motors-com-536918.html",
+        "moneycontrol_stock_id": "TML02",
+        "moneycontrol_stock_name": "Tata Motors",
+        "moneycontrol_sector": "Automobile & Ancillaries",
+        "status": "verified"
+    },
+    "TATAPOWER": {
+        "company_name": "Tata Power Co. Ltd.",
+        "symbol": "TATAPOWER",
+        "isin": "INE245A01021",
+        "board_url": "https://mmb.moneycontrol.com/forum-topics/stocks/tata-power-1904.html",
+        "moneycontrol_stock_id": "TPC",
+        "moneycontrol_stock_name": "The Tata Power Company",
+        "moneycontrol_sector": "Power",
+        "status": "verified"
+    },
+    "TORNTPHARM": {
+        "company_name": "Torrent Pharmaceuticals Ltd.",
+        "symbol": "TORNTPHARM",
+        "isin": "INE685A01028",
+        "board_url": "https://mmb.moneycontrol.com/forum-topics/stocks/torrent-pharma-45803.html",
+        "moneycontrol_stock_id": "TP06",
+        "moneycontrol_stock_name": "Torrent Pharmaceuticals",
+        "moneycontrol_sector": "Healthcare",
+        "status": "verified"
+    },
+    "TIINDIA": {
+        "company_name": "Tube Investments of India Ltd.",
+        "symbol": "TIINDIA",
+        "isin": "INE974X01010",
+        "board_url": "https://mmb.moneycontrol.com/forum-topics/stocks/tube-investment-38842.html",
+        "moneycontrol_stock_id": "TIIND54076",
+        "moneycontrol_stock_name": "Tube Investments of India Ltd",
+        "moneycontrol_sector": "Automobile & Ancillaries",
+        "status": "verified"
+    },
+    "UPL": {
+        "company_name": "UPL Ltd.",
+        "symbol": "UPL",
+        "isin": "INE628A01036",
+        "board_url": "https://mmb.moneycontrol.com/forum-topics/stocks/upl-138976.html",
+        "moneycontrol_stock_id": "SI10",
+        "moneycontrol_stock_name": "UPL",
+        "moneycontrol_sector": "Chemicals",
+        "status": "verified"
+    },
+    "UNIONBANK": {
+        "company_name": "Union Bank of India",
+        "symbol": "UNIONBANK",
+        "isin": "INE692A01016",
+        "board_url": "https://mmb.moneycontrol.com/forum-topics/stocks/union-bank-2644.html",
+        "moneycontrol_stock_id": "UBI01",
+        "moneycontrol_stock_name": "Union Bank of India",
+        "moneycontrol_sector": "Banks",
+        "status": "verified"
+    },
+    "UNITDSPR": {
+        "company_name": "United Spirits Ltd.",
+        "symbol": "UNITDSPR",
+        "isin": "INE854D01024",
+        "board_url": "https://mmb.moneycontrol.com/forum-topics/stocks/united-spirits-2029.html",
+        "moneycontrol_stock_id": "MC08",
+        "moneycontrol_stock_name": "United Spirits",
+        "moneycontrol_sector": "Alcohol",
+        "status": "verified"
+    },
+    "VBL": {
+        "company_name": "Varun Beverages Ltd.",
+        "symbol": "VBL",
+        "isin": "INE200M01039",
+        "board_url": "https://mmb.moneycontrol.com/forum-topics/stocks/varun-beverages-510387.html",
+        "moneycontrol_stock_id": "VB05",
+        "moneycontrol_stock_name": "Varun Beverages",
+        "moneycontrol_sector": "FMCG",
+        "status": "verified"
+    },
+    "VAML": {
+        "company_name": "Vedanta Aluminium Metal Ltd.",
+        "symbol": "VAML",
+        "isin": "INE1CDF01017",
+        "board_url": "https://mmb.moneycontrol.com/forum-topics/stocks/vedanta-aluminium-metal-ltd-538240.html",
+        "moneycontrol_stock_id": "VAM",
+        "moneycontrol_stock_name": "Vedanta Aluminium Metal",
+        "moneycontrol_sector": "Metals & Mining",
+        "status": "verified"
+    },
+    "VEDL": {
+        "company_name": "Vedanta Ltd.",
+        "symbol": "VEDL",
+        "isin": "INE205A01025",
+        "board_url": "https://mmb.moneycontrol.com/forum-topics/stocks/vedanta-5141.html",
+        "moneycontrol_stock_id": "SG",
+        "moneycontrol_stock_name": "Vedanta",
+        "moneycontrol_sector": "Metals & Mining",
+        "status": "verified"
+    },
+    "VMM": {
+        "company_name": "Vishal Mega Mart Ltd.",
+        "symbol": "VMM",
+        "isin": "INE01EA01019",
+        "board_url": "https://mmb.moneycontrol.com/forum-topics/stocks/vishal-mega-mart-531884.html",
+        "moneycontrol_stock_id": "VMML",
+        "moneycontrol_stock_name": "Vishal Mega Mart",
+        "moneycontrol_sector": "FMCG",
+        "status": "verified"
+    },
+    "IDEA": {
+        "company_name": "Vodafone Idea Ltd.",
+        "symbol": "IDEA",
+        "isin": "INE669E01016",
+        "board_url": "https://mmb.moneycontrol.com/forum-topics/stocks/idea-cellular-246717.html",
+        "moneycontrol_stock_id": "IC8",
+        "moneycontrol_stock_name": "Vodafone Idea",
+        "moneycontrol_sector": "Telecom",
+        "status": "verified"
+    },
+    "VOLTAS": {
+        "company_name": "Voltas Ltd.",
+        "symbol": "VOLTAS",
+        "isin": "INE226A01021",
+        "board_url": "https://mmb.moneycontrol.com/forum-topics/stocks/voltas-10128.html",
+        "moneycontrol_stock_id": "V",
+        "moneycontrol_stock_name": "Voltas",
+        "moneycontrol_sector": "Consumer Durables",
+        "status": "verified"
+    },
+    "WAAREEENER": {
+        "company_name": "Waaree Energies Ltd.",
+        "symbol": "WAAREEENER",
+        "isin": "INE377N01017",
+        "board_url": "https://mmb.moneycontrol.com/forum-topics/stocks/waaree-energies-531127.html",
+        "moneycontrol_stock_id": "WEL01",
+        "moneycontrol_stock_name": "Waaree Energies",
+        "moneycontrol_sector": "Capital Goods",
+        "status": "verified"
+    },
+    "YESBANK": {
+        "company_name": "Yes Bank Ltd.",
+        "symbol": "YESBANK",
+        "isin": "INE528G01035",
+        "board_url": "https://mmb.moneycontrol.com/forum-topics/stocks/yes-bank-246084.html",
+        "moneycontrol_stock_id": "YB",
+        "moneycontrol_stock_name": "Yes Bank",
+        "moneycontrol_sector": "Banks",
+        "status": "verified"
+    },
+    "ZYDUSLIFE": {
+        "company_name": "Zydus Lifesciences Ltd.",
+        "symbol": "ZYDUSLIFE",
+        "isin": "INE010B01027",
+        "board_url": "https://mmb.moneycontrol.com/forum-topics/stocks/cadila-health-6821.html",
+        "moneycontrol_stock_id": "CHC",
+        "moneycontrol_stock_name": "Zydus Lifesciences",
+        "moneycontrol_sector": "Healthcare",
+        "status": "verified"
+    }
+}

@@ -30,11 +30,11 @@ from datasketch import MinHash, MinHashLSH
 
 ROOT = Path(__file__).resolve().parents[1]
 
-INPUT_FILE = ROOT / "Dataset" / "moneycontrol_all_raw.csv"
+INPUT_FILE = ROOT / "Dataset" / "moneycontrol_all_raw_3.csv"
 
-OUTPUT_CSV = ROOT / "Dataset" / "moneycontrol_clean_deduplicated.csv"
-OUTPUT_PARQUET = ROOT / "Dataset" / "moneycontrol_clean_deduplicated.parquet"
-REPORT_FILE = ROOT / "Dataset" / "moneycontrol_cleaning_report.json"
+OUTPUT_CSV = ROOT / "Dataset" / "moneycontrol_clean_deduplicated_3.csv"
+OUTPUT_PARQUET = ROOT / "Dataset" / "moneycontrol_clean_deduplicated_3.parquet"
+REPORT_FILE = ROOT / "Dataset" / "moneycontrol_cleaning_report_3.json"
 
 
 # ============================================================

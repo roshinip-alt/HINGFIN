@@ -1,0 +1,7 @@
+stage,records_remaining,records_removed
+Raw dataset,908,0
+Length filtering,776,132
+Promotional filtering,768,8
+Duplicate-author filtering,768,0
+Exact deduplication,761,7
+Near-duplicate deduplication,759,2

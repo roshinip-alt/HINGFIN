@@ -1,51 +1,150 @@
 symbol,company_name,url,posts_collected,target,target_met,status
-ADANIENT,Adani Enterprises Ltd.,https://mmb.moneycontrol.com/forum-topics/stocks/adani-enterpris-6541.html,200,200,True,OK
-ADANIPORTS,Adani Ports and Special Economic Zone Ltd.,https://mmb.moneycontrol.com/forum-topics/stocks/adani-ports-246820.html,203,200,True,OK
-APOLLOHOSP,Apollo Hospitals Enterprise Ltd.,https://mmb.moneycontrol.com/forum-topics/stocks/apollo-hospital-4161.html,202,200,True,OK
-ASIANPAINT,Asian Paints Ltd.,https://mmb.moneycontrol.com/forum-topics/stocks/asian-paints-262.html,208,200,True,OK
-AXISBANK,Axis Bank Ltd.,https://mmb.moneycontrol.com/forum-topics/stocks/axis-bank-3142.html,207,200,True,OK
-BAJAJ-AUTO,Bajaj Auto Ltd.,https://mmb.moneycontrol.com/forum-topics/stocks/bajaj-auto-246891.html,207,200,True,OK
-BAJFINANCE,Bajaj Finance Ltd.,https://mmb.moneycontrol.com/forum-topics/stocks/bajaj-finance-62781.html,200,200,True,OK
-BAJAJFINSV,Bajaj Finserv Ltd.,https://mmb.moneycontrol.com/forum-topics/stocks/bajaj-finserv-246890.html,208,200,True,OK
-BEL,Bharat Electronics Ltd.,https://mmb.moneycontrol.com/forum-topics/stocks/bharat-elec-8141.html,200,200,True,OK
-BHARTIARTL,Bharti Airtel Ltd.,https://mmb.moneycontrol.com/forum-topics/stocks/bharti-airtel-1202.html,200,200,True,OK
-CIPLA,Cipla Ltd.,https://mmb.moneycontrol.com/forum-topics/stocks/cipla-421.html,207,200,True,OK
-COALINDIA,Coal India Ltd.,https://mmb.moneycontrol.com/forum-topics/stocks/coal-india-509175.html,201,200,True,OK
-DRREDDY,Dr. Reddy's Laboratories Ltd.,https://mmb.moneycontrol.com/forum-topics/stocks/dr-reddys-labs-2201.html,203,200,True,OK
-EICHERMOT,Eicher Motors Ltd.,https://mmb.moneycontrol.com/forum-topics/stocks/eicher-motors-4381.html,204,200,True,OK
-ETERNAL,Eternal Ltd.,https://mmb.moneycontrol.com/forum-topics/stocks/eternal-511696.html,201,200,True,OK
-GRASIM,Grasim Industries Ltd.,https://mmb.moneycontrol.com/forum-topics/stocks/grasim-2261.html,167,200,False,SHORT
-HCLTECH,HCL Technologies Ltd.,https://mmb.moneycontrol.com/forum-topics/stocks/hcl-tech-682.html,202,200,True,OK
-HDFCBANK,HDFC Bank Ltd.,https://mmb.moneycontrol.com/forum-topics/stocks/hdfc-bank-4962.html,200,200,True,OK
-HDFCLIFE,HDFC Life Insurance Company Ltd.,https://mmb.moneycontrol.com/forum-topics/stocks/hdfc-life-510633.html,209,200,True,OK
-HINDALCO,Hindalco Industries Ltd.,https://mmb.moneycontrol.com/forum-topics/stocks/hindalco-6261.html,207,200,True,OK
-HINDUNILVR,Hindustan Unilever Ltd.,https://mmb.moneycontrol.com/forum-topics/stocks/hul-1147.html,170,200,False,SHORT
-ICICIBANK,ICICI Bank Ltd.,https://mmb.moneycontrol.com/forum-topics/stocks/icici-bank-6422.html,157,200,False,SHORT
-ITC,ITC Ltd.,https://mmb.moneycontrol.com/forum-topics/stocks/itc-341.html,160,200,False,SHORT
-INFY,Infosys Ltd.,https://mmb.moneycontrol.com/forum-topics/stocks/infosys-4001.html,180,200,False,SHORT
-INDIGO,InterGlobe Aviation Ltd.,https://mmb.moneycontrol.com/forum-topics/stocks/interglobe-avi-510104.html,207,200,True,OK
-JSWSTEEL,JSW Steel Ltd.,https://mmb.moneycontrol.com/forum-topics/stocks/jsw-steel-3121.html,201,200,True,OK
-JIOFIN,Jio Financial Services Ltd.,https://mmb.moneycontrol.com/forum-topics/stocks/jio-financial-513786.html,200,200,True,OK
-KOTAKBANK,Kotak Mahindra Bank Ltd.,https://mmb.moneycontrol.com/forum-topics/stocks/kotak-mahindra-3441.html,200,200,True,OK
-LT,Larsen & Toubro Ltd.,https://mmb.moneycontrol.com/forum-topics/stocks/larsen-4721.html,200,200,True,OK
-M&M,Mahindra & Mahindra Ltd.,https://mmb.moneycontrol.com/forum-topics/stocks/mm-4662.html,202,200,True,OK
-MARUTI,Maruti Suzuki India Ltd.,https://mmb.moneycontrol.com/forum-topics/stocks/maruti-suzuki-51385.html,207,200,True,OK
-MAXHEALTH,Max Healthcare Institute Ltd.,https://mmb.moneycontrol.com/forum-topics/stocks/max-healthcare-511544.html,209,200,True,OK
-NTPC,NTPC Ltd.,https://mmb.moneycontrol.com/forum-topics/stocks/ntpc-164775.html,202,200,True,OK
-NESTLEIND,Nestle India Ltd.,https://mmb.moneycontrol.com/forum-topics/stocks/nestle-37141.html,201,200,True,OK
-ONGC,Oil & Natural Gas Corporation Ltd.,https://mmb.moneycontrol.com/forum-topics/stocks/ongc-2161.html,200,200,True,OK
-POWERGRID,Power Grid Corporation of India Ltd.,https://mmb.moneycontrol.com/forum-topics/stocks/power-grid-corp-246800.html,155,200,False,SHORT
-RELIANCE,Reliance Industries Ltd.,https://mmb.moneycontrol.com/forum-topics/stocks/reliance-322.html,160,200,False,SHORT
-SBILIFE,SBI Life Insurance Company Ltd.,https://mmb.moneycontrol.com/forum-topics/stocks/sbi-life-insurance-company-510586.html,184,200,False,SHORT
-SHRIRAMFIN,Shriram Finance Ltd.,https://mmb.moneycontrol.com/forum-topics/stocks/shriram-trans-40841.html,126,200,False,SHORT
-SBIN,State Bank of India,https://mmb.moneycontrol.com/forum-topics/stocks/sbi-406.html,189,200,False,SHORT
-SUNPHARMA,Sun Pharmaceutical Industries Ltd.,https://mmb.moneycontrol.com/forum-topics/stocks/sun-pharma-7841.html,207,200,True,OK
-TCS,Tata Consultancy Services Ltd.,https://mmb.moneycontrol.com/forum-topics/stocks/tcs-148716.html,190,200,False,SHORT
-TATACONSUM,Tata Consumer Products Ltd.,https://mmb.moneycontrol.com/forum-topics/stocks/tata-global-bev-3225.html,145,200,False,SHORT
-TMPV,Tata Motors Passenger Vehicles Ltd.,https://mmb.moneycontrol.com/forum-topics/stocks/tmpv-1605.html,200,200,True,OK
-TATASTEEL,Tata Steel Ltd.,https://mmb.moneycontrol.com/forum-topics/stocks/tata-steel-1421.html,174,200,False,SHORT
-TECHM,Tech Mahindra Ltd.,https://mmb.moneycontrol.com/forum-topics/stocks/tech-mahindra-246596.html,126,200,False,SHORT
-TITAN,Titan Company Ltd.,https://mmb.moneycontrol.com/forum-topics/stocks/titan-company-3643.html,152,200,False,SHORT
-TRENT,Trent Ltd.,https://mmb.moneycontrol.com/forum-topics/stocks/trent-5221.html,161,200,False,SHORT
-ULTRACEMCO,UltraTech Cement Ltd.,https://mmb.moneycontrol.com/forum-topics/stocks/ultratechcement-186021.html,156,200,False,SHORT
-WIPRO,Wipro Ltd.,https://mmb.moneycontrol.com/forum-topics/stocks/wipro-1901.html,158,200,False,SHORT
+ACC,ACC Ltd.,https://mmb.moneycontrol.com/forum-topics/stocks/acc-865.html,191,200,False,SHORT
+ACMESOLAR,ACME Solar Holdings Ltd.,https://mmb.moneycontrol.com/forum-topics/stocks/acme-solar-531784.html,146,200,False,SHORT
+AIAENG,AIA Engineering Ltd.,https://mmb.moneycontrol.com/forum-topics/stocks/aia-engineering-246307.html,0,200,False,FAILED: TimeoutException
+AWL,AWL Agri Business Ltd.,https://mmb.moneycontrol.com/forum-topics/stocks/awl-agri-511867.html,200,200,True,OK
+AADHARHFC,Aadhar Housing Finance Ltd.,https://mmb.moneycontrol.com/forum-topics/stocks/aadhar-housing-523407.html,201,200,True,OK
+AARTIIND,Aarti Industries Ltd.,https://mmb.moneycontrol.com/forum-topics/stocks/aarti-ind-37210.html,184,200,False,SHORT
+AAVAS,Aavas Financiers Ltd.,https://mmb.moneycontrol.com/forum-topics/stocks/aavas-financiers-510844.html,171,200,False,SHORT
+ABBOTINDIA,Abbott India Ltd.,https://mmb.moneycontrol.com/forum-topics/stocks/abbott-india-4882.html,200,200,True,OK
+ACE,Action Construction Equipment Ltd.,https://mmb.moneycontrol.com/forum-topics/stocks/action-const-246863.html,178,200,False,SHORT
+ACUTAAS,Acutaas Chemicals Ltd.,https://mmb.moneycontrol.com/forum-topics/stocks/acutaas-chem-511734.html,206,200,True,OK
+ABREL,Aditya Birla Real Estate Ltd.,https://mmb.moneycontrol.com/forum-topics/stocks/aditya-birla-re-3966.html,183,200,False,SHORT
+ABSLAMC,Aditya Birla Sun Life AMC Ltd.,https://mmb.moneycontrol.com/forum-topics/stocks/aditya-birla-sun-life-511758.html,8,200,False,SHORT
+CPPLUS,Aditya Infotech Ltd.,https://mmb.moneycontrol.com/forum-topics/stocks/aditya-infotech-536775.html,191,200,False,SHORT
+AEGISLOG,Aegis Logistics Ltd.,https://mmb.moneycontrol.com/forum-topics/stocks/aegis-logistics-51626.html,173,200,False,SHORT
+AEGISVOPAK,Aegis Vopak Terminals Ltd.,https://mmb.moneycontrol.com/forum-topics/stocks/aegis-vopak-terminals-ltd-14863141.html,7,200,False,SHORT
+AETHER,Aether Industries Ltd.,https://mmb.moneycontrol.com/forum-topics/stocks/aether-industries-511960.html,182,200,False,SHORT
+AFCONS,Afcons Infrastructure Ltd.,https://mmb.moneycontrol.com/forum-topics/stocks/afcons-infrastructure-531781.html,172,200,False,SHORT
+AFFLE,Affle 3i Ltd.,https://mmb.moneycontrol.com/forum-topics/stocks/affle-511001.html,99,200,False,SHORT
+AJANTPHARM,Ajanta Pharmaceuticals Ltd.,https://mmb.moneycontrol.com/forum-topics/stocks/ajanta-pharma-32524.html,66,200,False,SHORT
+ALKEM,Alkem Laboratories Ltd.,https://mmb.moneycontrol.com/forum-topics/stocks/alkem-lab-510146.html,188,200,False,SHORT
+ABDL,Allied Blenders and Distillers Ltd.,https://mmb.moneycontrol.com/forum-topics/stocks/allied-blenders-529003.html,187,200,False,SHORT
+ARE&M,Amara Raja Energy & Mobility Ltd.,https://mmb.moneycontrol.com/forum-topics/stocks/amara-raja-batt-9625.html,196,200,False,SHORT
+AMBER,Amber Enterprises India Ltd.,https://mmb.moneycontrol.com/forum-topics/stocks/amber-enterprises-india-510676.html,208,200,True,OK
+ANANDRATHI,Anand Rathi Wealth Ltd.,https://mmb.moneycontrol.com/forum-topics/stocks/anand-rathi-511816.html,194,200,False,SHORT
+ANANTRAJ,Anant Raj Ltd.,https://mmb.moneycontrol.com/forum-topics/stocks/anant-raj-242074.html,196,200,False,SHORT
+ANGELONE,Angel One Ltd.,https://mmb.moneycontrol.com/forum-topics/stocks/angel-511555.html,204,200,True,OK
+ANTHEM,Anthem Biosciences Ltd.,https://mmb.moneycontrol.com/forum-topics/stocks/anthem-biosciences-536769.html,183,200,False,SHORT
+ANURAS,Anupam Rasayan India Ltd.,https://mmb.moneycontrol.com/forum-topics/stocks/anupam-511631.html,0,200,False,FAILED: TimeoutException
+APOLLOTYRE,Apollo Tyres Ltd.,https://mmb.moneycontrol.com/forum-topics/stocks/apollo-tyres-9282.html,0,200,False,FAILED: TimeoutException
+APTUS,Aptus Value Housing Finance India Ltd.,https://mmb.moneycontrol.com/forum-topics/stocks/aptus-value-511717.html,168,200,False,SHORT
+ASAHIINDIA,Asahi India Glass Ltd.,https://mmb.moneycontrol.com/forum-topics/stocks/asahi-india-821.html,189,200,False,SHORT
+ASTERDM,Aster DM Quality Care Ltd.,https://mmb.moneycontrol.com/forum-topics/stocks/aster-dm-qua-510697.html,186,200,False,SHORT
+ATHERENERG,Ather Energy Ltd.,https://mmb.moneycontrol.com/forum-topics/stocks/ather-energy-535775.html,200,200,True,OK
+ATUL,Atul Ltd.,https://mmb.moneycontrol.com/forum-topics/stocks/atul-47501.html,200,200,True,OK
+AIIL,Authum Investment & Infrastructure Ltd.,https://mmb.moneycontrol.com/forum-topics/stocks/authum-invest-509916.html,188,200,False,SHORT
+AVANTIFEED,Avanti Feeds Ltd.,https://mmb.moneycontrol.com/forum-topics/stocks/avanti-feeds-42010.html,191,200,False,SHORT
+AZAD,Azad Engineering Ltd.,https://mmb.moneycontrol.com/forum-topics/stocks/azad-engineering-515626.html,204,200,True,OK
+BEML,BEML Ltd.,https://mmb.moneycontrol.com/forum-topics/stocks/beml-12241.html,188,200,False,SHORT
+BLS,BLS International Services Ltd.,https://mmb.moneycontrol.com/forum-topics/stocks/bls-internation-510273.html,195,200,False,SHORT
+BAGMANE,Bagmane Prime Office REIT,https://mmb.moneycontrol.com/forum-topics/stocks/bagmane-prime-office-reit-537713.html,0,200,False,FAILED: TimeoutException
+BAJAJHFL,Bajaj Housing Finance Ltd.,https://mmb.moneycontrol.com/forum-topics/stocks/bajaj-housing-finance-530222.html,202,200,True,OK
+BALKRISIND,Balkrishna Industries Ltd.,https://mmb.moneycontrol.com/forum-topics/stocks/balkrishna-ind-62801.html,41,200,False,SHORT
+BALRAMCHIN,Balrampur Chini Mills Ltd.,https://mmb.moneycontrol.com/forum-topics/stocks/balrampur-chini-18801.html,142,200,False,SHORT
+BANDHANBNK,Bandhan Bank Ltd.,https://mmb.moneycontrol.com/forum-topics/stocks/bandhan-bank-510718.html,203,200,True,OK
+BATAINDIA,Bata India Ltd.,https://mmb.moneycontrol.com/forum-topics/stocks/bata-india-10022.html,158,200,False,SHORT
+BELRISE,Belrise Industries Ltd.,https://mmb.moneycontrol.com/forum-topics/stocks/belrise-industries-535975.html,132,200,False,SHORT
+BERGEPAINT,Berger Paints India Ltd.,https://mmb.moneycontrol.com/forum-topics/stocks/berger-paints-51442.html,2,200,False,SHORT
+BHARATCOAL,Bharat Coking Coal Ltd.,https://mmb.moneycontrol.com/forum-topics/stocks/bharat-coking-537062.html,199,200,False,SHORT
+BHARTIHEXA,Bharti Hexacom Ltd.,https://mmb.moneycontrol.com/forum-topics/stocks/bharti-hexacom-523381.html,0,200,False,FAILED: TimeoutException
+BSOFT,Birlasoft Ltd.,https://mmb.moneycontrol.com/forum-topics/stocks/birlasoft-69010.html,189,200,False,SHORT
+BBOX,Black Box Ltd.,https://mmb.moneycontrol.com/forum-topics/stocks/agc-networks-3623.html,199,200,False,SHORT
+FIRSTCRY,Brainbees Solutions Ltd.,https://mmb.moneycontrol.com/forum-topics/stocks/brainbees-solutions-529050.html,204,200,True,OK
+BRIGADE,Brigade Enterprises Ltd.,https://mmb.moneycontrol.com/forum-topics/stocks/brigade-ent-246829.html,108,200,False,SHORT
+BIRET,Brookfield India Real Estate Trust,https://mmb.moneycontrol.com/forum-topics/stocks/brookfield-511610.html,0,200,False,FAILED: TimeoutException
+CCL,CCL Products (I) Ltd.,https://mmb.moneycontrol.com/forum-topics/stocks/ccl-products-14744.html,43,200,False,SHORT
+CESC,CESC Ltd.,https://mmb.moneycontrol.com/forum-topics/stocks/cesc-48181.html,30,200,False,SHORT
+CIEINDIA,CIE Automotive India Ltd.,https://mmb.moneycontrol.com/forum-topics/stocks/mahindra-cie-246506.html,68,200,False,SHORT
+CRISIL,CRISIL Ltd.,https://mmb.moneycontrol.com/forum-topics/stocks/crisil-5983.html,169,200,False,SHORT
+CANFINHOME,Can Fin Homes Ltd.,https://mmb.moneycontrol.com/forum-topics/stocks/can-fin-homes-6823.html,54,200,False,SHORT
+CANHLIFE,Canara HSBC Life Insurance Company Ltd.,https://mmb.moneycontrol.com/forum-topics/stocks/canara-hsbc-life-insurance-company-536864.html,43,200,False,SHORT
+CAPLIPOINT,Caplin Point Laboratories Ltd.,https://mmb.moneycontrol.com/forum-topics/stocks/caplin-labs-125175.html,209,200,True,OK
+CGCL,Capri Global Capital Ltd.,https://mmb.moneycontrol.com/forum-topics/stocks/capri-global-242797.html,181,200,False,SHORT
+CARBORUNIV,Carborundum Universal Ltd.,https://mmb.moneycontrol.com/forum-topics/stocks/carborundum-4462.html,0,200,False,FAILED: TimeoutException
+CARTRADE,Cartrade Tech Ltd.,https://mmb.moneycontrol.com/forum-topics/stocks/cartrade-511714.html,183,200,False,SHORT
+CASTROLIND,Castrol India Ltd.,https://mmb.moneycontrol.com/forum-topics/stocks/castrol-2002.html,200,200,True,OK
+CEATLTD,Ceat Ltd.,https://mmb.moneycontrol.com/forum-topics/stocks/ceat-40281.html,63,200,False,SHORT
+CEMPRO,Cemindia Projects Ltd.,https://mmb.moneycontrol.com/forum-topics/stocks/cemindia-proj-246290.html,186,200,False,SHORT
+CENTRALBK,Central Bank of India,https://mmb.moneycontrol.com/forum-topics/stocks/central-bank-162035.html,190,200,False,SHORT
+CDSL,Central Depository Services (India) Ltd.,https://mmb.moneycontrol.com/forum-topics/stocks/cdsl-510517.html,176,200,False,SHORT
+CMPDI,Central Mine Planning & Design Institute Ltd.,https://mmb.moneycontrol.com/forum-topics/stocks/central-mine-planning-537178.html,0,200,False,FAILED: TimeoutException
+CHAMBLFERT,Chambal Fertilizers & Chemicals Ltd.,https://mmb.moneycontrol.com/forum-topics/stocks/chambal-fert-3962.html,204,200,True,OK
+CHENNPETRO,Chennai Petroleum Corporation Ltd.,https://mmb.moneycontrol.com/forum-topics/stocks/chennai-petro-3602.html,200,200,True,OK
+CHOICEIN,Choice International Ltd.,https://mmb.moneycontrol.com/forum-topics/stocks/choice-financia-242564.html,173,200,False,SHORT
+CHOLAHLDNG,Cholamandalam Financial Holdings Ltd.,https://mmb.moneycontrol.com/forum-topics/stocks/cholamandalam-511041.html,0,200,False,FAILED: TimeoutException
+CUB,City Union Bank Ltd.,https://mmb.moneycontrol.com/forum-topics/stocks/city-union-bank-10681.html,161,200,False,SHORT
+CLEANMAX,Clean Max Enviro Energy Solutions Ltd.,https://mmb.moneycontrol.com/forum-topics/stocks/clean-max-envir-537141.html,34,200,False,SHORT
+CLEAN,Clean Science and Technology Ltd.,https://mmb.moneycontrol.com/forum-topics/stocks/clean-science-511694.html,205,200,True,OK
+COHANCE,Cohance Lifesciences Ltd.,https://mmb.moneycontrol.com/forum-topics/stocks/cohance-life-511500.html,202,200,True,OK
+CAMS,Computer Age Management Services Ltd.,https://mmb.moneycontrol.com/forum-topics/stocks/computer-age-511551.html,201,200,True,OK
+CONCORDBIO,Concord Biotech Ltd.,https://mmb.moneycontrol.com/forum-topics/stocks/concord-biotech-513310.html,193,200,False,SHORT
+COROMANDEL,Coromandel International Ltd.,https://mmb.moneycontrol.com/forum-topics/stocks/coromandel-int-37343.html,170,200,False,SHORT
+CRAFTSMAN,Craftsman Automation Ltd.,https://mmb.moneycontrol.com/forum-topics/stocks/craftsman-511633.html,64,200,False,SHORT
+CREDITACC,CreditAccess Grameen Ltd.,https://mmb.moneycontrol.com/forum-topics/stocks/creditaccess-grameen-510814.html,34,200,False,SHORT
+CROMPTON,Crompton Greaves Consumer Electricals Ltd.,https://mmb.moneycontrol.com/forum-topics/stocks/cg-consumer-2061.html,0,200,False,FAILED: TimeoutException
+CUPID,Cupid Ltd.,https://mmb.moneycontrol.com/forum-topics/stocks/cupid-58747.html,160,200,False,SHORT
+CYIENT,Cyient Ltd.,https://mmb.moneycontrol.com/forum-topics/stocks/cyient-3644.html,46,200,False,SHORT
+DOMS,DOMS Industries Ltd.,https://mmb.moneycontrol.com/forum-topics/stocks/doms-industries-515609.html,0,200,False,FAILED: TimeoutException
+DALBHARAT,Dalmia Bharat Ltd.,https://mmb.moneycontrol.com/forum-topics/stocks/ocl-510909.html,192,200,False,SHORT
+DATAPATTNS,Data Patterns (India) Ltd.,https://mmb.moneycontrol.com/forum-topics/stocks/data-patterns-511833.html,201,200,True,OK
+DEEPAKFERT,Deepak Fertilisers & Petrochemicals Corp. Ltd.,https://mmb.moneycontrol.com/forum-topics/stocks/deepak-fert-37687.html,103,200,False,SHORT
+DEEPAKNTR,Deepak Nitrite Ltd.,https://mmb.moneycontrol.com/forum-topics/stocks/deepak-nitrite-4602.html,174,200,False,SHORT
+DELHIVERY,Delhivery Ltd.,https://mmb.moneycontrol.com/forum-topics/stocks/delhivery-511946.html,181,200,False,SHORT
+DEVYANI,Devyani International Ltd.,https://mmb.moneycontrol.com/forum-topics/stocks/devyani-511710.html,168,200,False,SHORT
+LALPATHLAB,Dr. Lal Path Labs Ltd.,https://mmb.moneycontrol.com/forum-topics/stocks/dr-lal-pathlab-510145.html,197,200,False,SHORT
+EIDPARRY,E.I.D. Parry (India) Ltd.,https://mmb.moneycontrol.com/forum-topics/stocks/eid-parry-8621.html,170,200,False,SHORT
+EIHOTEL,EIH Ltd.,https://mmb.moneycontrol.com/forum-topics/stocks/eih-28801.html,0,200,False,FAILED: TimeoutException
+EMBASSY,EMBASSY OFFICE PARKS REIT,https://mmb.moneycontrol.com/forum-topics/stocks/embassy-office-parks-reit-510953.html,0,200,False,FAILED: TimeoutException
+ELECON,Elecon Engineering Co. Ltd.,https://mmb.moneycontrol.com/forum-topics/stocks/elecon-eng-43324.html,192,200,False,SHORT
+ELGIEQUIP,Elgi Equipments Ltd.,https://mmb.moneycontrol.com/forum-topics/stocks/elgi-equipments-21622.html,157,200,False,SHORT
+EMAMILTD,Emami Ltd.,https://mmb.moneycontrol.com/forum-topics/stocks/emami-128798.html,164,200,False,SHORT
+EMCURE,Emcure Pharmaceuticals Ltd.,https://mmb.moneycontrol.com/forum-topics/stocks/emcure-pharmaceutica-529013.html,91,200,False,SHORT
+EMMVEE,Emmvee Photovoltaic Power Ltd.,https://mmb.moneycontrol.com/forum-topics/stocks/emmvee-photovoltaic-power-ltd-536901.html,204,200,True,OK
+ENDURANCE,Endurance Technologies Ltd.,https://mmb.moneycontrol.com/forum-topics/stocks/endurance-technologies-510377.html,177,200,False,SHORT
+ENGINERSIN,Engineers India Ltd.,https://mmb.moneycontrol.com/forum-topics/stocks/engineersind-4982.html,204,200,True,OK
+ESCORTS,Escorts Kubota Ltd.,https://mmb.moneycontrol.com/forum-topics/stocks/escorts-5161.html,129,200,False,SHORT
+FACT,Fertilisers and Chemicals Travancore Ltd.,https://mmb.moneycontrol.com/forum-topics/stocks/fertchem-2962.html,162,200,False,SHORT
+FINCABLES,Finolex Cables Ltd.,https://mmb.moneycontrol.com/forum-topics/stocks/finolex-cables-11381.html,44,200,False,SHORT
+FSL,Firstsource Solutions Ltd.,https://mmb.moneycontrol.com/forum-topics/stocks/firstsource-sol-246705.html,200,200,True,OK
+FIVESTAR,Five-Star Business Finance Ltd.,https://mmb.moneycontrol.com/forum-topics/stocks/five-star-business-512077.html,165,200,False,SHORT
+FORCEMOT,Force Motors Ltd.,https://mmb.moneycontrol.com/forum-topics/stocks/force-motors-246241.html,200,200,True,OK
+FRACTAL,Fractal Analytics Ltd.,https://mmb.moneycontrol.com/forum-topics/stocks/fractal-analyti-537111.html,178,200,False,SHORT
+GABRIEL,Gabriel India Ltd.,https://mmb.moneycontrol.com/forum-topics/stocks/gabriel-india-6705.html,208,200,True,OK
+GALLANTT,Gallantt Ispat Ltd.,https://mmb.moneycontrol.com/forum-topics/stocks/gallantt-metal-246358.html,163,200,False,SHORT
+GRSE,Garden Reach Shipbuilders & Engineers Ltd.,https://mmb.moneycontrol.com/forum-topics/stocks/garden-reach-shipbuilders--engineers-510839.html,197,200,False,SHORT
+GICRE,General Insurance Corporation of India,https://mmb.moneycontrol.com/forum-topics/stocks/general-insurance-corporationindia-510618.html,201,200,True,OK
+GILLETTE,Gillette India Ltd.,https://mmb.moneycontrol.com/forum-topics/stocks/gillette-india-620.html,166,200,False,SHORT
+GLAND,Gland Pharma Ltd.,https://mmb.moneycontrol.com/forum-topics/stocks/gland-511584.html,174,200,False,SHORT
+GLAXO,Glaxosmithkline Pharmaceuticals Ltd.,https://mmb.moneycontrol.com/forum-topics/stocks/glaxosmithkline-924.html,175,200,False,SHORT
+MEDANTA,Global Health Ltd.,https://mmb.moneycontrol.com/forum-topics/stocks/global-health-512074.html,162,200,False,SHORT
+GPIL,Godawari Power & Ispat Ltd.,https://mmb.moneycontrol.com/forum-topics/stocks/godawari-power-246364.html,194,200,False,SHORT
+GODREJIND,Godrej Industries Ltd.,https://mmb.moneycontrol.com/forum-topics/stocks/godrej-ind-8923.html,185,200,False,SHORT
+GRANULES,Granules India Ltd.,https://mmb.moneycontrol.com/forum-topics/stocks/granules-india-40061.html,147,200,False,SHORT
+GRAPHITE,Graphite India Ltd.,https://mmb.moneycontrol.com/forum-topics/stocks/graphite-india-8501.html,187,200,False,SHORT
+GRAVITA,Gravita India Ltd.,https://mmb.moneycontrol.com/forum-topics/stocks/gravita-india-509215.html,201,200,True,OK
+GESHIP,Great Eastern Shipping Co. Ltd.,https://mmb.moneycontrol.com/forum-topics/stocks/ge-shipping-1086.html,194,200,False,SHORT
+FLUOROCHEM,Gujarat Fluorochemicals Ltd.,https://mmb.moneycontrol.com/forum-topics/stocks/gfl-511040.html,135,200,False,SHORT
+GMDCLTD,Gujarat Mineral Development Corporation Ltd.,https://mmb.moneycontrol.com/forum-topics/stocks/gmdc-9541.html,195,200,False,SHORT
+HBLENGINE,HBL Engineering Ltd.,https://mmb.moneycontrol.com/forum-topics/stocks/hbl-eng-53746.html,201,200,True,OK
+HDBFS,HDB Financial Services Ltd.,https://mmb.moneycontrol.com/forum-topics/stocks/hdb-financial-536761.html,172,200,False,SHORT
+HEGAM,HEG Advanced Materials Ltd.,https://mmb.moneycontrol.com/forum-topics/stocks/hegam-3222.html,189,200,False,SHORT
+HFCL,HFCL Ltd.,https://mmb.moneycontrol.com/forum-topics/stocks/hfcl-2961.html,200,200,True,OK
+HEXT,Hexaware Technologies Ltd.,https://mmb.moneycontrol.com/forum-topics/stocks/hexaware-tech-533660.html,135,200,False,SHORT
+HSCL,Himadri Speciality Chemical Ltd.,https://mmb.moneycontrol.com/forum-topics/stocks/himadri-special-56563.html,200,200,True,OK
+HOMEFIRST,Home First Finance Company India Ltd.,https://mmb.moneycontrol.com/forum-topics/stocks/home-first-511605.html,149,200,False,SHORT
+HONASA,Honasa Consumer Ltd.,https://mmb.moneycontrol.com/forum-topics/stocks/honasa-consumer-515431.html,180,200,False,SHORT
+HONAUT,Honeywell Automation India Ltd.,https://mmb.moneycontrol.com/forum-topics/stocks/honeywell-autom-3245.html,177,200,False,SHORT
+HUDCO,Housing & Urban Development Corporation Ltd.,https://mmb.moneycontrol.com/forum-topics/stocks/housing--urban-development-corporation-510499.html,201,200,True,OK
+ICICILIFE,ICICI Life Insurance Ltd.,https://mmb.moneycontrol.com/forum-topics/stocks/icici-life-insu-510328.html,156,200,False,SHORT
+IDBI,IDBI Bank Ltd.,https://mmb.moneycontrol.com/forum-topics/stocks/idbi-bank-2643.html,181,200,False,SHORT
+IFCI,IFCI Ltd.,https://mmb.moneycontrol.com/forum-topics/stocks/ifci-3239.html,190,200,False,SHORT
+IIFL,IIFL Finance Ltd.,https://mmb.moneycontrol.com/forum-topics/stocks/iifl-holdings-243439.html,206,200,True,OK
+INOXINDIA,INOX India Ltd.,https://mmb.moneycontrol.com/forum-topics/stocks/inox-india-515616.html,194,200,False,SHORT
+IRB,IRB Infrastructure Developers Ltd.,https://mmb.moneycontrol.com/forum-topics/stocks/irb-infra-246849.html,207,200,True,OK
+IRCON,IRCON International Ltd.,https://mmb.moneycontrol.com/forum-topics/stocks/ircon-international-510836.html,183,200,False,SHORT
+ITCHOTELS,ITC Hotels Ltd.,https://mmb.moneycontrol.com/forum-topics/stocks/itc-hotels-533661.html,209,200,True,OK
+ITI,ITI Ltd.,https://mmb.moneycontrol.com/forum-topics/stocks/iti-12542.html,183,200,False,SHORT
+INDIACEM,India Cements Ltd.,https://mmb.moneycontrol.com/forum-topics/stocks/india-cements-5881.html,41,200,False,SHORT
+INDIAMART,Indiamart Intermesh Ltd.,https://mmb.moneycontrol.com/forum-topics/stocks/indiamart-inter-510989.html,187,200,False,SHORT
+IEX,Indian Energy Exchange Ltd.,https://mmb.moneycontrol.com/forum-topics/stocks/indian-energy-exchange-510616.html,201,200,True,OK

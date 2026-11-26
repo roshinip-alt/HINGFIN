@@ -8,8 +8,8 @@ import requests
 
 BASE_DIR = Path(__file__).resolve().parents[1]
 
-INPUT_FILE = BASE_DIR / "Dataset" / "NIFTY50.csv"
-OUTPUT_FILE = BASE_DIR / "Dataset" / "board_url_lookup.json"
+INPUT_FILE = BASE_DIR / "Dataset" / "NIFTY150_new.csv"
+OUTPUT_FILE = BASE_DIR / "Dataset" / "board_url_lookup_3.json"
 
 
 SEARCH_URL = (

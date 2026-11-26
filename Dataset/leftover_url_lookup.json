@@ -1,0 +1,22 @@
+{
+    "CROMPTON": {
+        "company_name": "Crompton Greaves Consumer Electricals Ltd.",
+        "symbol": "CROMPTON",
+        "isin": "INE299U01018",
+        "board_url": "https://mmb.moneycontrol.com/forum-topics/stocks/cg-consumer-2061.html",
+        "moneycontrol_stock_id": "CGC01",
+        "moneycontrol_stock_name": "Crompton Greaves Consumer Electrical",
+        "moneycontrol_sector": "Consumer Durables",
+        "status": "verified"
+    },
+    "BIRET": {
+        "company_name": "Brookfield India Real Estate Trust",
+        "symbol": "BIRET",
+        "isin": "INE0FDU25010",
+        "board_url": "https://mmb.moneycontrol.com/forum-topics/stocks/brookfield-511610.html",
+        "moneycontrol_stock_id": "BIR",
+        "moneycontrol_stock_name": "Brookfield India Real Estate Trust",
+        "moneycontrol_sector": "Real Estate",
+        "status": "verified"
+    }
+}
